@@ -1,0 +1,30 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+*.local
+*.log
+*.pem
+*.key
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Output and caches
+node_modules/
+dist/
+target/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.coverage
+coverage/
+playwright-report/
+test-results/
+graphify-out/cache/
+/infra/backup/**/*.sql*
+/infra/backup/**/*.dump
+/infra/backup/**/*.tar*

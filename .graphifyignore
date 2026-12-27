@@ -1,0 +1,20 @@
+# Keep development tools and generated outputs out of application scans.
+.agents/
+.codex/
+graphify-out/
+tools/graphify/
+skills-lock.json
+# Editable documents and Draw.io diagrams are indexed by build_docs.py.
+HireMind_Final_v1.1.pdf
+HireMind_System_Design.pdf
+HireMind_Database_Design.pdf
+HireMind_ERD.pdf
+# Generated dependencies, credentials and build output
+.env
+.env.*
+node_modules/
+.venv/
+target/
+dist/
+playwright-report/
+test-results/

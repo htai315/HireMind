@@ -1,0 +1,50 @@
+{
+  "docs/HireMind_DB_02/System_Design_01a/HireMind_System_Design.docx": {
+    "mtime": 1798187189.2411547,
+    "seen": 1798299229.7386289,
+    "ast_hash": "4851a77820352941e8466a81633a8900",
+    "semantic_hash": "4851a77820352941e8466a81633a8900"
+  },
+  "docs/HireMind_DB_02/HireMind_Database_Design.docx": {
+    "mtime": 1798259718.892198,
+    "seen": 1798299229.7386289,
+    "ast_hash": "1a41134a3851f7948c1aa87aee5a3412",
+    "semantic_hash": "1a41134a3851f7948c1aa87aee5a3412"
+  },
+  "docs/HireMind_Final_v1.1/HireMind_Final_v1.1.docx": {
+    "mtime": 1798185253.008829,
+    "seen": 1798299229.7386289,
+    "ast_hash": "4803a06df2801ca8f1d3221afdff14c9",
+    "semantic_hash": "4803a06df2801ca8f1d3221afdff14c9"
+  },
+  "docs/HireMind_DB_02/HireMind_Data_Dictionary.xlsx": {
+    "mtime": 1798259709.1245034,
+    "seen": 1798299229.7386289,
+    "ast_hash": "29d4a1d4b4d8bdea723dcefd217058a9",
+    "semantic_hash": "29d4a1d4b4d8bdea723dcefd217058a9"
+  },
+  "docs/HireMind_DB_02/Backend_Spring_Boot_01.md": {
+    "mtime": 1798259821.6715648,
+    "seen": 1798299229.7386289,
+    "ast_hash": "b6fc2977e2d4ffad96b3e4261040fb1d",
+    "semantic_hash": "b6fc2977e2d4ffad96b3e4261040fb1d"
+  },
+  "docs/HireMind_DB_02/HireMind_API_01.json": {
+    "mtime": 1798259761.9072895,
+    "seen": 1798299229.7386289,
+    "ast_hash": "50ccfe00e5776aa33b1f5e699746e174",
+    "semantic_hash": "50ccfe00e5776aa33b1f5e699746e174"
+  },
+  "docs/HireMind_DB_02/HireMind_ERD.drawio": {
+    "mtime": 1798259716.9158902,
+    "seen": 1798299229.7386289,
+    "ast_hash": "58cc5fded2e70b426b2e24e55a3547d7",
+    "semantic_hash": "58cc5fded2e70b426b2e24e55a3547d7"
+  },
+  "docs/HireMind_DB_02/System_Design_01a/HireMind_Architecture.drawio": {
+    "mtime": 1798187188.9830525,
+    "seen": 1798299229.7386289,
+    "ast_hash": "8a5f4ad38a83a3ddc87d211940466404",
+    "semantic_hash": "8a5f4ad38a83a3ddc87d211940466404"
+  }
+}

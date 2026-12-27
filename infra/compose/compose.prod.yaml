@@ -1,0 +1,12 @@
+# Production profile preview. Supply production secrets separately.
+services:
+  api:
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+  worker:
+    environment:
+      SPRING_PROFILES_ACTIVE: prod,worker
+  web:
+    security_opt: ["no-new-privileges:true"]
+  ai:
+    security_opt: ["no-new-privileges:true"]

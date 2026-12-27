@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/ai-service/.venv",
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "search.exclude": {
+    "**/target": true,
+    "**/.venv": true,
+    "**/node_modules": true,
+    "graphify-out": true
+  }
+}

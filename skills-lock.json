@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "skills": {
+    "architecture-and-design": {
+      "source": "danielteles/awesome-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/architecture-and-design/SKILL.md",
+      "computedHash": "ea5a4f060c29173d66c3ed2fc7ea360cfc74c7ebce430ccc4b73c6f2f57853b9"
+    },
+    "authentication-authorization": {
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/authentication-authorization/SKILL.md",
+      "computedHash": "6982e43ee3061283fbc028179a22f28babdab968a9717eac72e4b5e86b6227f5"
+    },
+    "core-typescript": {
+      "source": "danielteles/awesome-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/core-typescript/SKILL.md",
+      "computedHash": "e0a001aa0484681c5bbc31b60282e8387808e976f9386c487c93395215ea69c9"
+    },
+    "data-access-and-migrations": {
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data-access-and-migrations/SKILL.md",
+      "computedHash": "8af702f1f2b04243b7a318926c02790256274b9a7a64c5813033c32b5650c337"
+    },
+    "docker-compose-patterns": {
+      "source": "docker/skills",
+      "sourceType": "github",
+      "skillPath": "skills/docker-compose-patterns/SKILL.md",
+      "computedHash": "a13ebffb8e35ec2323609dd7abf8d8da9d69e2243f72cdc3e9fcb38d661c01b6"
+    },
+    "external-integrations-and-messaging": {
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/external-integrations-and-messaging/SKILL.md",
+      "computedHash": "5347d84b1d01cf68846682e28425ac3d2a7dc79eacb1a657502df87a1f39e861"
+    },
+    "fastapi": {
+      "source": "fastapi/fastapi",
+      "sourceType": "github",
+      "skillPath": "fastapi/.agents/skills/fastapi/SKILL.md",
+      "computedHash": "b9788b5fafa6fe677cd20d5f514b5269a4249b1b92554b6dc30ed89a44510466"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "computedHash": "106acf230014cbb43ca34e6410371321b56ca742f9ee0442e8ec05bf02eb0384"
+    },
+    "graphify": {
+      "source": "Graphify-Labs/graphify",
+      "sourceType": "github",
+      "skillPath": "graphify/skill-agents.md",
+      "computedHash": "50a1e50021c241ca5bfeda0e65ce883e7577efebbfcd00ad2943690d4525c6f7"
+    },
+    "pgvector-semantic-search": {
+      "source": "timescale/pg-aiguide",
+      "sourceType": "github",
+      "skillPath": "skills/pgvector-semantic-search/SKILL.md",
+      "computedHash": "f0e22ff48c4611668d0c5c8a5255d1a3e1e9a0137b7c9cf887a4661b972f96c7"
+    },
+    "playwright-best-practices": {
+      "source": "currents-dev/playwright-best-practices-skill",
+      "sourceType": "github",
+      "skillPath": "playwright-best-practices/SKILL.md",
+      "computedHash": "634cbd076ce1e22bd714ada7417d3635a057fdcf78574aa70d99f91cb018283c"
+    },
+    "rag-architect": {
+      "source": "Jeffallan/claude-skills",
+      "sourceType": "github",
+      "skillPath": "plugin/skills/rag-architect/SKILL.md",
+      "computedHash": "e28c2d4d222a580f30f7e286ae44df772d44671cf0f362f5d7e1095fca3c91b5"
+    },
+    "react": {
+      "source": "danielteles/awesome-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react/SKILL.md",
+      "computedHash": "9336349ec051e348e408fa884cf865cda4f7b869400f213ded59dbcff92d7656"
+    },
+    "spring-boot-api-contracts": {
+      "source": "alefiengo/spring-boot-tools",
+      "sourceType": "github",
+      "skillPath": "skills/spring-boot-api-contracts/SKILL.md",
+      "computedHash": "07938d5f58c97266fe825c2030daf58cf03e707ae1aeb7c0763c41991761160c"
+    },
+    "spring-boot-modulith": {
+      "source": "alefiengo/spring-boot-tools",
+      "sourceType": "github",
+      "skillPath": "skills/spring-boot-modulith/SKILL.md",
+      "computedHash": "d751b8926d8cfd61ceb7a91ceee542ac4abc13398acb7cc5b872d0796774cfee"
+    },
+    "spring-boot-skill": {
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/spring-boot/SKILL.md",
+      "computedHash": "55d88e39b746009741b1329ffdbd35b25843bf23e7a8b1b2e85d6f1d72311cfb"
+    },
+    "spring-boot-testing": {
+      "source": "alefiengo/spring-boot-tools",
+      "sourceType": "github",
+      "skillPath": "skills/spring-boot-testing/SKILL.md",
+      "computedHash": "1c48986ce12ddb2a3c876a42ea5dbe1b3e18201d55c7f69ba91dc2a477158461"
+    },
+    "spring-security-testing": {
+      "source": "spring-ai-community/spring-testing-skills",
+      "sourceType": "github",
+      "skillPath": "skills/spring-security-testing/SKILL.md",
+      "computedHash": "dbfa9c3b67c958b17a161484b4bbb9360d2acc1b46c758cb2a90777321169609"
+    },
+    "supabase-postgres-best-practices": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "computedHash": "e14e276241805c97dbcfe40dcbea1a3035269cc7293cac4b1832dda41a835e60"
+    },
+    "systematic-debugging": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "computedHash": "276fb0aadb002ab930cc2a56de89e16995a2e3e70b33587652bf0a5fb123148d"
+    },
+    "test-driven-development": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "computedHash": "3cfe4ebb6fa7288f668d87880d279c8e48f7a92b63415e296857060f5ce22e05"
+    },
+    "verification-before-completion": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "skillPath": "skills/verification-before-completion/SKILL.md",
+      "computedHash": "b529822bdac4b197b180fe12225cff86b930b65910435103c10622df7f041651"
+    }
+  }
+}

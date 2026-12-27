@@ -1,0 +1,32 @@
+openapi: 3.0.3
+info:
+  title: HireMind operational endpoint
+  version: 0.1.0
+paths:
+  /api/v1/health:
+    get:
+      operationId: publicHealth
+      summary: Kiểm tra kết nối với PostgreSQL và pgvector
+      responses:
+        '200':
+          description: Sẵn sàng
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+              example: { status: UP, database: UP }
+        '503':
+          description: Lỗi kết nối hoặc chưa có extension vector
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+              example: { status: DOWN, database: DOWN }
+components:
+  schemas:
+    Health:
+      type: object
+      required: [status, database]
+      properties:
+        status: { type: string, enum: [UP, DOWN] }
+        database: { type: string, enum: [UP, DOWN] }

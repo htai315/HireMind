@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
+  main:
+    banner-mode: off

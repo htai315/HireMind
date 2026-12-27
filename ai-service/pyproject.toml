@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hiremind-ai"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["fastapi[standard]==0.169.0", "uvicorn==0.58.0", "pydantic==2.14.4"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0", "httpx==0.29.0"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

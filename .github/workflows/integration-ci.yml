@@ -1,0 +1,52 @@
+name: HireMind Compose and browser
+on:
+  push:
+    paths:
+      - 'compose.yaml'
+      - 'frontend/**'
+      - 'backend/**'
+      - 'ai-service/**'
+      - 'infra/**'
+      - 'tests/**'
+      - 'scripts/**'
+      - '.env.example'
+      - '.github/workflows/integration-ci.yml'
+  pull_request:
+    paths:
+      - 'compose.yaml'
+      - 'frontend/**'
+      - 'backend/**'
+      - 'ai-service/**'
+      - 'infra/**'
+      - 'tests/**'
+      - 'scripts/**'
+      - '.env.example'
+      - '.github/workflows/integration-ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.19.0'
+          cache: npm
+          cache-dependency-path: tests/e2e/package-lock.json
+      - run: npm ci
+        working-directory: tests/e2e
+      - run: npx playwright install --with-deps chromium
+        working-directory: tests/e2e
+      - run: python scripts/development/up.py
+      - run: python tests/integration/smoke.py
+      - run: npm test
+        working-directory: tests/e2e
+      - if: failure()
+        run: docker compose ps -a
+      - if: always()
+        run: docker compose down

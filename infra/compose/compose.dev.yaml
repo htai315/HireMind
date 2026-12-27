@@ -1,0 +1,8 @@
+# Only for local tools. The default stack publishes just the web application.
+services:
+  postgres:
+    ports: ["127.0.0.1:${DB_PORT:-5432}:5432"]
+  minio:
+    ports: ["127.0.0.1:9000:9000", "127.0.0.1:9001:9001"]
+  mailpit:
+    ports: ["127.0.0.1:8025:8025", "127.0.0.1:1025:1025"]
