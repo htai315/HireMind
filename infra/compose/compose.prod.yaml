@@ -3,10 +3,18 @@ services:
   api:
     environment:
       SPRING_PROFILES_ACTIVE: prod
+      HM_ORIGIN: ${HM_PROD_ORIGIN:-https://hiremind.invalid}
+  mailpit:
+    ports: !reset []
+    networks: !override [data]
   worker:
     environment:
       SPRING_PROFILES_ACTIVE: prod,worker
   web:
+    image: hiremind-web:prod
+    build:
+      args:
+        VITE_M0_DEMO: "off"
     security_opt: ["no-new-privileges:true"]
   ai:
     security_opt: ["no-new-privileges:true"]

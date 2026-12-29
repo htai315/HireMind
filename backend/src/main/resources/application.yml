@@ -1,4 +1,19 @@
 spring:
+  task:
+    scheduling:
+      pool:
+        size: 3
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
+  mail:
+    host: localhost
+    port: 1025
+    properties:
+      mail.smtp.connectiontimeout: 3000
+      mail.smtp.timeout: 5000
+      mail.smtp.writetimeout: 5000
   application:
     name: hiremind
   profiles:

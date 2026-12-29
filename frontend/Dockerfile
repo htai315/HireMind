@@ -3,7 +3,9 @@ WORKDIR /web
 COPY frontend/package*.json ./
 RUN --mount=type=cache,target=/root/.npm npm ci --no-fund --no-audit
 COPY frontend/ ./
-RUN npm run build
+COPY tests/fixtures/m0/scenario.json /tests/fixtures/m0/scenario.json
+ARG VITE_M0_DEMO=on
+RUN VITE_M0_DEMO="$VITE_M0_DEMO" npm run build
 
 FROM nginx:1.28.0-alpine
 COPY infra/nginx/nginx.conf /etc/nginx/nginx.conf

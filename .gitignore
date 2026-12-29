@@ -11,7 +11,11 @@
 .DS_Store
 Thumbs.db
 
+# Disposable copies of the synthetic test data
+/tests/fixtures/.runtime/
+
 # Output and caches
+/.ai-cache/
 node_modules/
 dist/
 target/

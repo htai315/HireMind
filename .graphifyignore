@@ -14,6 +14,8 @@ HireMind_ERD.pdf
 .env.*
 node_modules/
 .venv/
+.ai-cache/
+tests/fixtures/.runtime/
 target/
 dist/
 playwright-report/

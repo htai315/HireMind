@@ -39,11 +39,23 @@ services:
 
   api:
     <<: *spring
+    depends_on:
+      postgres:
+        condition: service_healthy
+      private-storage:
+        condition: service_completed_successfully
     image: hiremind-backend:m0
     environment:
       <<: *database
       SPRING_PROFILES_ACTIVE: ${HM_PROFILE:-dev}
-    networks: [edge, data]
+      HM_ORIGIN: ${HM_ORIGIN:-http://127.0.0.1:${WEB_PORT:-8080}}
+      AI_BASE_URL: http://ai:8000
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      SPRING_MAIL_HOST: mailpit
+      SPRING_MAIL_PORT: 1025
+      MINIO_APP_PASSWORD: ${MINIO_APP_PASSWORD:?Run python scripts/setup/init_env.py}
+    networks: [edge, data, compute]
 
   worker:
     <<: *spring
@@ -51,13 +63,23 @@ services:
       <<: *database
       SPRING_PROFILES_ACTIVE: ${HM_PROFILE:-dev},worker
       AI_BASE_URL: http://ai:8000
+      MINIO_READER_PASSWORD: ${MINIO_READER_PASSWORD:?Run python scripts/setup/init_env.py}
       SMTP_HOST: mailpit
       SMTP_PORT: "1025"
+      SPRING_MAIL_HOST: mailpit
+      SPRING_MAIL_PORT: 1025
     networks: [data, compute]
 
   ai:
     build: ./ai-service
     image: hiremind-ai:m0
+    environment:
+      HM_ENCODER_DIR: /models/mini
+      HM_RANKER_DIR: /models/ranker
+      TOKENIZERS_PARALLELISM: "false"
+    volumes:
+      - ./.ai-cache/minilm-v1:/models/mini:ro
+      - ./.ai-cache/mmarco-v1:/models/ranker:ro
     restart: unless-stopped
     networks: [compute]
     healthcheck:
@@ -100,10 +122,36 @@ services:
       timeout: 3s
       retries: 10
 
+  private-storage:
+    image: minio/minio:RELEASE.2025-09-07T16-13-09Z
+    depends_on:
+      minio:
+        condition: service_healthy
+    networks: [data]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-hiremind}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Run python scripts/setup/init_env.py}
+      MINIO_APP_PASSWORD: ${MINIO_APP_PASSWORD:?Run python scripts/setup/init_env.py}
+      MINIO_READER_PASSWORD: ${MINIO_READER_PASSWORD:?Run python scripts/setup/init_env.py}
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        mc alias set hm http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD"
+        mc mb --ignore-existing hm/hiremind-private
+        echo '{"Version":"2012-10-17","Statement":[{"Effect":"Allow","Action":["s3:GetObject","s3:PutObject","s3:DeleteObject"],"Resource":["arn:aws:s3:::hiremind-private/verification/*","arn:aws:s3:::hiremind-private/resumes/*","arn:aws:s3:::hiremind-private/avatars/*","arn:aws:s3:::hiremind-private/supplements/*","arn:aws:s3:::hiremind-private/offers/*"]}]}' > /tmp/policy.json
+        mc admin policy create hm verification /tmp/policy.json
+        mc admin user add hm hm-verification "$$MINIO_APP_PASSWORD"
+        mc admin policy attach hm verification --user hm-verification
+        echo '{"Version":"2012-10-17","Statement":[{"Effect":"Allow","Action":["s3:GetObject"],"Resource":["arn:aws:s3:::hiremind-private/resumes/*"]}]}' > /tmp/reader.json
+        mc admin policy create hm resume-reader /tmp/reader.json
+        mc admin user add hm hm-reader "$$MINIO_READER_PASSWORD"
+        mc admin policy attach hm resume-reader --user hm-reader
+
   mailpit:
+    ports: ["127.0.0.1:${MAILPIT_PORT:-8025}:8025"]
     image: axllent/mailpit@sha256:9b3a463be15354c0f0eba91697d80e3e0d8a5623ef0e627cacc836bc17fd5231
     restart: unless-stopped
-    networks: [data]
+    networks: [data, mailbox]
     healthcheck:
       test: ["CMD", "/mailpit", "readyz"]
       interval: 5s
@@ -112,6 +160,7 @@ services:
 
 networks:
   edge:
+  mailbox:
   data:
     internal: true
   compute:

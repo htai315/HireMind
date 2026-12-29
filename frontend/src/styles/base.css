@@ -8,7 +8,18 @@ body {
 }
 #root { max-width: 1136px; padding: 0 48px; margin: auto; }
 .brand { display: flex; align-items: center; gap: 11px; height: 104px; font-weight: 820; font-size: 25px; letter-spacing: -1px; }
-.milestone { margin-left: auto; font-size: 13px; letter-spacing: 1px; color: #476080; border: 1px solid #c7d5eb; padding: 5px 10px; border-radius: 8px; }
+.demo-link { margin-left: auto; color: #1643be; font-size: 14px; letter-spacing: 0; text-decoration: none; }
+.demo-link:hover { text-decoration: underline; }
+.jobs-link { margin-left:auto; color:#1643be; font-size:14px; letter-spacing:0; text-decoration:none }
+.demo-link + .jobs-link, .jobs-link + .milestone { margin-left:0 }
+@media(max-width:540px){.brand {flex-wrap:wrap;align-content:center}.brand .jobs-link {font-size:12px}}
+@media (max-width: 400px) {
+  .brand .demo-link { font-size: 12px; }
+  .brand { gap: 6px; font-size: 18px; }
+  .brand .milestone { font-size: 12px; padding: 4px; }
+  .brand img { width: 28px; height: 28px; }
+}
+.milestone { margin-left: auto; font-size: 13px; letter-spacing: 0; color: white; background: #1643be; text-decoration: none; padding: 8px 12px; border-radius: 8px; }
 main { margin: clamp(16px, 8vh, 115px) auto 50px; }
 .summary {
   display: grid;

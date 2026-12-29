@@ -1,0 +1,15 @@
+.offer fieldset { border:0; padding:0; margin:0; min-width:0 }
+.offer-body { margin:18px 0; padding:18px; background:#f4f8ff; border-radius:12px }
+.offer-body .spread span { background:#e1f3ee; color:#0a6756; font-weight:750; padding:5px 10px; border-radius:8px }
+.offer dl { display:grid; grid-template-columns:145px 1fr; gap:12px; margin:14px 0 }
+.offer dt { font-weight:700; color:#475d7c }
+.offer dd { margin:0; white-space:pre-wrap }
+.offer label { min-width:0 }
+.offer .row label { flex:1 1 210px }
+.offer input,.offer textarea,.offer button { max-width:100%; min-width:0; overflow-wrap:anywhere }
+.offer form>button { margin-top:12px }
+@media(max-width:600px){
+  .offer-body { padding:14px }
+  .offer dl { grid-template-columns:1fr; gap:2px }
+  .offer dd { margin-bottom:10px }
+}

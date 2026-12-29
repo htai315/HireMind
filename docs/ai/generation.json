@@ -1,0 +1,127 @@
+[
+  {
+    "model": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "cases": [
+      {
+        "id": "J4",
+        "schema_and_sources": false,
+        "raw": "{\"id\": \"J4\", \"requirement\": \"Spring Boot và PostgreSQL\", \"decision\": \"Có mô tả sử dụng\", \"evidence\": {\"cv2-s04\": \"Xây dựng dịch vụ tra cứu tài liệu bằng Spring Boot, PostgreSQL và pgvector cho hệ thống RAG.\"}}",
+        "seconds": 5.069
+      },
+      {
+        "id": "J5",
+        "schema_and_sources": false,
+        "raw": "{\"id\": \"J5\", \"requirement\": \"Docker Compose\", \"decision\": \"Cần làm rõ\", \"evidence\": {\"cv2-s02\": \"Java, SQL, Git, Docker.\"}}",
+        "seconds": 3.535
+      },
+      {
+        "id": "J6",
+        "schema_and_sources": false,
+        "raw": "{\"id\": \"J6\", \"requirement\": \"Kafka\", \"decision\": \"Chưa có bằng chứng\", \"evidence\": []}",
+        "seconds": 2.607
+      }
+    ],
+    "prompt": 1,
+    "dtype": "torch.float32"
+  },
+  {
+    "model": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "dtype": "torch.float32",
+    "prompt": 2,
+    "cases": [
+      {
+        "id": "J4",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J4\",\"explanation\":\"CV liệt kê Spring Boot và PostgreSQL trong mục mô tả sử dụng.\",\"sources\":[\"cv2-s04\"]}",
+        "seconds": 3.466
+      },
+      {
+        "id": "J5",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J5\",\"explanation\":\"CV liệt kê Docker Compose trong mục kỹ năng.\",\"sources\":[\"cv2-s02\"]}",
+        "seconds": 2.402
+      },
+      {
+        "id": "J6",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J6\",\"explanation\":\"CV liệt kê Kafka trong mục kỹ năng, nhưng không có bằng chứng về Kafka trong CV.\",\"sources\":[]}",
+        "seconds": 2.754
+      }
+    ]
+  },
+  {
+    "model": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "torch.bfloat16",
+    "prompt": 2,
+    "cases": [
+      {
+        "id": "J4",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J4\",\"explanation\":\"CV mô tả sử dụng Spring Boot và PostgreSQL trong dự án RAG (Relevance-Aware Generation) cho hệ thống tra cứu tài liệu.\",\"sources\":[\"cv2-s04\"]}",
+        "seconds": 12.3
+      },
+      {
+        "id": "J5",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J5\",\"explanation\":\"CV cần thêm thông tin về Docker Compose.\",\"sources\":[\"cv2-s02\"]}",
+        "seconds": 8.153
+      },
+      {
+        "id": "J6",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J6\",\"explanation\":\"Chưa có bằng chứng về Kafka trong CV.\",\"sources\":[]}",
+        "seconds": 7.616
+      }
+    ]
+  },
+  {
+    "model": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "dtype": "torch.float32",
+    "prompt": 3,
+    "cases": [
+      {
+        "id": "J4",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J4\",\"explanation\":\"CV mô tả sử dụng Spring Boot và PostgreSQL trong dịch vụ tra cứu tài liệu.\",\"sources\":[\"cv2-s04\"]}",
+        "seconds": 3.582
+      },
+      {
+        "id": "J5",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J5\",\"explanation\":\"CV liệt kê Java, SQL, Git, Docker trong mục kỹ năng.\",\"sources\":[\"cv2-s02\"]}",
+        "seconds": 3.132
+      },
+      {
+        "id": "J6",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J6\",\"explanation\":\"CV không liệt kê Kafka trong mục kỹ năng.\",\"sources\":[]}",
+        "seconds": 2.576
+      }
+    ]
+  },
+  {
+    "model": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "torch.bfloat16",
+    "prompt": 3,
+    "cases": [
+      {
+        "id": "J4",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J4\",\"explanation\":\"CV mô tả xây dựng dịch vụ tra cứu tài liệu bằng Spring Boot, PostgreSQL và pgvector.\",\"sources\":[\"cv2-s04\"]}",
+        "seconds": 18.711
+      },
+      {
+        "id": "J5",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J5\",\"explanation\":\"CV nêu Java, SQL, Git, Docker, nhưng chưa có bằng chứng về Docker Compose.\",\"sources\":[\"cv2-s02\"]}",
+        "seconds": 13.8
+      },
+      {
+        "id": "J6",
+        "schema_and_sources": true,
+        "raw": "{\"id\":\"J6\",\"explanation\":\"Chưa có bằng chứng về Kafka trong CV.\",\"sources\":[]}",
+        "seconds": 12.566
+      }
+    ]
+  }
+]

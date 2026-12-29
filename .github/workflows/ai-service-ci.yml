@@ -3,12 +3,14 @@ on:
   push:
     paths:
       - 'ai-service/**'
+      - 'tests/fixtures/m0/**'
       - 'tests/contracts/**'
       - 'contracts/openapi/internal-ai-api/**'
       - '.github/workflows/ai-service-ci.yml'
   pull_request:
     paths:
       - 'ai-service/**'
+      - 'tests/fixtures/m0/**'
       - 'tests/contracts/**'
       - 'contracts/openapi/internal-ai-api/**'
       - '.github/workflows/ai-service-ci.yml'

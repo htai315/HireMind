@@ -42,8 +42,10 @@ jobs:
         working-directory: tests/e2e
       - run: npx playwright install --with-deps chromium
         working-directory: tests/e2e
+      - run: python -m unittest discover -s tests/m0
       - run: python scripts/development/up.py
       - run: python tests/integration/smoke.py
+      - run: python -B -X utf8 tests/integration/m1_01.py
       - run: npm test
         working-directory: tests/e2e
       - if: failure()

@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "version": 1,
+  "jobs": {
+    "java1": "Java Backend Fresher. Xây dựng dịch vụ Spring Boot và PostgreSQL. Ưu tiên Docker Compose và Kafka.",
+    "java2": "Junior server engineer. Develop REST APIs using Spring Boot, JPA and PostgreSQL. Java 17.",
+    "data1": "Kỹ sư dữ liệu. Xây dựng luồng đồng bộ kho dữ liệu, điều phối Airflow, tối ưu Spark.",
+    "data2": "Data platform engineer. Schedule ETL in Airflow and build batch ingestion with Python and Spark.",
+    "bi1": "Chuyên viên phân tích dữ liệu kinh doanh. Theo dõi doanh thu qua biểu đồ Power BI và truy vấn SQL.",
+    "bi2": "Business intelligence analyst. Create dashboards, monitor sales and explain trends with SQL and Tableau.",
+    "web1": "Lập trình giao diện React, TypeScript. Chuyển bản vẽ Figma thành trang web responsive.",
+    "web2": "Frontend developer. Build accessible browser components with React, TypeScript and CSS.",
+    "mobile1": "Lập trình Android bằng Kotlin. Phát triển ứng dụng đặt xe, hỗ trợ lưu ngoại tuyến.",
+    "mobile2": "Android developer. Write native mobile apps using Jetpack Compose, Room and Kotlin.",
+    "ai1": "Kỹ sư AI. Xây dựng trợ lý hỏi đáp tài liệu tiếng Việt, truy xuất đoạn nguồn, đánh giá RAG và embedding.",
+    "ai2": "Machine learning engineer. Document question answering using LLMs, vector search and citations.",
+    "qa1": "Kiểm thử tự động giao diện web và API bằng Playwright, tích hợp kiểm tra hồi quy vào CI.",
+    "qa2": "QA automation engineer. Build browser regression suites using Selenium and Java, test REST endpoints.",
+    "ops1": "Vận hành cụm Kubernetes, triển khai dịch vụ, theo dõi cảnh báo và trực sự cố hệ thống.",
+    "ops2": "Site reliability engineer. On-call support, Kubernetes deployments, monitoring and incident response.",
+    "design1": "Thiết kế trải nghiệm người dùng. Phỏng vấn khách hàng, dựng nguyên mẫu tương tác bằng Figma.",
+    "design2": "Product designer. Conduct user research, prototype flows and run usability studies in Figma.",
+    "db1": "Quản trị PostgreSQL. Sao lưu và khôi phục cơ sở dữ liệu, tối ưu kế hoạch truy vấn, giám sát replication.",
+    "db2": "Database administrator. Maintain PostgreSQL backups, tune slow queries and manage streaming replicas.",
+    "extra1": "React Native developer. Build cross-platform iOS and Android screens in TypeScript.",
+    "extra2": "Backend Python. Xây dựng API cho sản phẩm quản lý tài liệu với FastAPI và PostgreSQL.",
+    "extra3": "Chuyên viên kiểm thử thủ công. Viết kịch bản kiểm thử cho ứng dụng ngân hàng, không lập trình.",
+    "extra4": "Computer vision engineer. Train image classification models in PyTorch and deploy them with Docker."
+  },
+  "intents": [
+    [["java1","java2"], "viết dịch vụ máy chủ với Spring Boot và cơ sở dữ liệu quan hệ", "Java API engineer using Spring and Postgres"],
+    [["data1","data2"], "lập lịch nạp dữ liệu hàng loạt vào kho bằng Airflow", "build scheduled data ingestion pipelines with Spark"],
+    [["bi1","bi2"], "làm báo cáo trực quan về doanh số với SQL", "visualize sales performance in business dashboards"],
+    [["web1","web2"], "lập trình giao diện chạy trên trình duyệt với React", "React web UI components for browsers"],
+    [["mobile1","mobile2"], "viết ứng dụng điện thoại thuần Android với Kotlin", "native Android application development in Kotlin"],
+    [["ai1","ai2"], "xây dựng hệ thống trả lời câu hỏi có trích dẫn từ tài liệu", "ground language model answers in retrieved text passages"],
+    [["qa1","qa2"], "tự động hóa kiểm tra hồi quy trên trình duyệt", "automated end to end testing of web applications"],
+    [["ops1","ops2"], "trực xử lý sự cố và giám sát hạ tầng container", "keep production services reliable during incidents on Kubernetes"],
+    [["design1","design2"], "nghiên cứu người dùng và tạo bản mẫu trải nghiệm sản phẩm", "interview users and prototype interactions before development"],
+    [["db1","db2"], "phụ trách sao lưu máy chủ dữ liệu và xử lý truy vấn chậm", "manage database recovery and replication for Postgres"]
+  ]
+}

@@ -3,10 +3,12 @@ on:
   push:
     paths:
       - 'frontend/**'
+      - 'tests/fixtures/m0/**'
       - '.github/workflows/frontend-ci.yml'
   pull_request:
     paths:
       - 'frontend/**'
+      - 'tests/fixtures/m0/**'
       - '.github/workflows/frontend-ci.yml'
   workflow_dispatch:
 

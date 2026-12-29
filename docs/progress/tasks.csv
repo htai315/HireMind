@@ -1,0 +1,492 @@
+﻿Mã,Nhóm,Phạm vi,Công việc,Căn cứ và điều kiện,Trạng thái,Cập nhật,Ghi chú và bằng chứng
+BASE-01,Nền tảng,Thiết kế,Đọc và lập bản đồ tài liệu thiết kế,"Đối chiếu phiên bản, dữ liệu và quyền AI",Đã xong,2026-12-26,"README.md, graphify-out/GRAPH_REPORT.md · 1.142 nút, 4.563 liên kết"
+BASE-02,Nền tảng,Công cụ,Cài skill hỗ trợ phát triển,Skill khả dụng trong phạm vi dự án,Đã xong,2026-12-26,".agents/skills/ · 23 skill, có Graphify"
+BASE-03,Nền tảng,Frontend,Dựng React và trang trạng thái,Trạng thái kết nối và thử lại trên hai kích thước,Đã xong,2026-12-27,8566ffb · frontend/tests/ · 4/4 Vitest
+BASE-04,Nền tảng,Backend,Dựng Spring API và Worker,"Bộ khung 19 module, kiểm tra ranh giới và sức khỏe",Đã xong,2026-12-27,8566ffb · backend/src/test/ · 4/4 Maven
+BASE-05,Nền tảng,AI,Dựng dịch vụ FastAPI nội bộ,Kiểm tra health và OpenAPI,Đã xong,2026-12-27,"8566ffb · ai-service/tests/ · 2/2 pytest, hợp đồng khớp"
+BASE-06,Nền tảng,Hạ tầng,"Chạy Compose, Nginx và Flyway V001","Web, API, Worker, FastAPI, PostgreSQL, MinIO và Mailpit",Đã xong,2026-12-27,"compose.yaml · 7/7 healthy, pgvector 0.8.6, tests/integration/smoke.py đạt"
+BASE-07,Nền tảng,Kiểm thử,Kiểm tra kết nối và thử lại trên trình duyệt,Máy tính và điện thoại,Đã xong,2026-12-27,8566ffb · tests/e2e/status.spec.ts · 4/4 Playwright
+BASE-08,Nền tảng,GitHub,Đưa bộ khung lên nhánh main và khai báo CI,Nhánh từ xa khớp commit nền tảng,Đã xong,2026-12-27,8566ffb · htai315/HireMind · 4 workflow active
+BASE-09,Nền tảng,GitHub,Xác nhận kết quả bốn workflow trên GitHub,"Có kết quả CI cho React, Spring, FastAPI và tích hợp",Chờ kiểm tra,2026-12-27,Chưa có lượt chạy tại thời điểm tra cứu. Cần lưu liên kết kết quả khi có.
+BASE-10,Nền tảng,Bàn giao,Thiết lập theo dõi tiến độ và bàn giao phiên,"Bảng tra cứu, nhật ký và quy tắc cập nhật",Đã xong,2026-12-27,"PROGRESS.md, AGENTS.md · 3/3 kiểm thử, đã thử bảng lọc trên máy tính và điện thoại giả lập."
+M0-01,Lộ trình,M0,Tạo bộ dữ liệu giả lập có thể khôi phục,"Final §27, §35 · An, Lan, Minh, công ty B, 2 CV, 3 JD. Khôi phục trùng khớp, mỗi bản có chủ sở hữu.",Đã xong,2026-12-27,"tests/fixtures/m0 · reset, 5/5 kiểm thử. Đã đọc lại trang 2 PDF và đoạn DOCX."
+M0-02,Lộ trình,M0,"Chốt ma trận quyền, trạng thái và mẫu kết quả","Final §04–05, §09, §29, §50 · J1–J6, P33–58, đúng phiên bản và đúng quyền.",Đã xong,2026-12-27,"docs/m0/permissions.md và cases.md · đã đối chiếu 6 quyền AI, J1–J6, 13 trạng thái đơn và 26 tình huống P33–P58."
+M0-03,Lộ trình,M0,Chuẩn bị mẫu UX cho luồng demo,"Final §24–25, §35 · đối chiếu mẫu dữ liệu và luồng đa vai trò.",Đã xong,2026-12-27,"Mẫu /demo/ với 5 góc nhìn. 12/12 Vitest và 14/14 Playwright toàn frontend đạt trên máy. Dữ liệu giả lập, chưa có API nghiệp vụ."
+M1-01,Lộ trình,M1,"Tạo migration danh tính, tài khoản, vai trò và phiên","DB 02 nhóm 01 · chạy thử trên PostgreSQL sạch, kiểm tra ràng buộc.",Đã xong,2026-12-28,"V002 · 6 bảng, 44 cột xác nhận trên PostgreSQL. Kiểm thử migration trên DB hiện có và DB sạch đạt."
+M1-02,Lộ trình,M1,"Đăng ký, đăng nhập, khôi phục và chuyển tư cách","GUE-13 đến GUE-17, REC-007 · email, Google, T31, T35.",Chờ kiểm tra,2026-12-28,"S04 và API Auth. Maven 11/11, Playwright 18/18. Google mới thử mô phỏng, chờ OAuth thật. T31/T35 cần thêm dữ liệu nghiệp vụ."
+M1-03,Lộ trình,M1,"Xác minh công ty, kiểm duyệt và bàn giao","Final §35, §50 · T20, T34, P38, P55. Chặn tự duyệt và thu quyền cũ.",Đã xong,2026-12-28,"CompanyTest, SubmissionTest và Playwright xác minh T20, T34, T71. Quyền người cũ chấm dứt và người mới chỉ nhận đơn còn hiệu lực trên schema thật."
+M2-01,Lộ trình,M2,"Quản lý hồ sơ, tệp, phiên bản CV và kỹ năng","Final §07, §35 · S04–08, quyền sở hữu, kiểm tra tệp PDF và DOCX.",Đã xong,2026-12-28,"V006, ProfileController, LibraryController và giao diện /candidate/. LibraryTest 5/5, Playwright 22/22 gồm T29, T35. Xem docs/m2/README.md."
+M2-02,Lộ trình,M2,"Phiên bản JD, duyệt tin, lọc và tìm theo từ khóa","Final §35, §50 · S01–03, S20–21, S29. Tìm được tin khi chưa có vector.",Đã xong,2026-12-28,"V008, JobDesk, JobController, /jobs/ và /jobs/manage/. Java 30/30, Playwright 24/24. T04, T25, T27, T36, T73 đạt. T05, T37 còn phần nộp đơn ở M3. Xem docs/m2/jobs.md."
+M3-01,Lộ trình,M3,"Ứng tuyển, ảnh chụp hồ sơ và quyền AI","Final §27, §35 · CAN-071, CAN-114, T08, T31. Chống nộp trùng và sai phiên bản.",Đã xong,2026-12-28,"V009, SubmissionService và /applications/. Java 38/38, Playwright 24/24. Chống gửi trùng, chốt CV/JD và liên hệ, quyền AI từng đơn. Xem docs/m3/README.md."
+M3-02,Lộ trình,M3,"Rút, nộp lại, thay CV và ATS cơ bản","Final §35, §50 · kiểm tra phân quyền, P45–48, P54.",Đã xong,2026-12-29,"V010–V011, docs/m3/ats.md. Java 45/45, Playwright 24/24. Rút, nộp lại, thay CV nguyên tử, JD mới, tài liệu và ATS trước phỏng vấn. T13, T14, T61, T63, T64, T78 đạt."
+M4-01,Lộ trình,M4,"Phân tích CV, JD và đối chiếu có nguồn","Final §25, SYS §09 · J1–J6, T54, T77. Thu quyền giữa chừng và chạy luồng chính khi tắt AI.",Đã xong,2026-12-29,"V012–V013, docs/m4/README.md. J1–J6 trên dữ liệu giả lập, PDF và DOCX có trích dẫn. Java 55/55, Playwright 24/24 và một lượt tạm dừng AI. T54, T77 đạt. Diễn giải theo mẫu, chưa tích hợp LLM."
+M5-01,Lộ trình,M5,"Tìm kiếm kết hợp, gợi ý và cá nhân hóa","Final §25, §35 · từ khóa, vector, RRF, bật tắt xếp hạng lại và phản hồi.",Đã xong,2026-12-29,"V014 và docs/m5/README.md. Lọc chung, MiniLM, RRF, mMARCO tùy chọn và gợi ý theo quyền. JobTest 14/14, FastAPI 13/13 với hai mô hình thật, Playwright 24/24 có MiniLM. Đánh giá chất lượng riêng thuộc AI-07."
+M6-01,Lộ trình,M6,"Phỏng vấn, Offer và thông báo","Final §25, §50 · đổi lịch, hết hạn, hủy sau nhận, email và SSE.",Đã xong,2026-12-29,"V015–V018 và docs/m6. Lịch nhiều vòng, Offer, hủy sau nhận, hộp thư SSE, Mailpit cục bộ. Java 81/81, Playwright 24/24. Chưa có SMTP sản xuất, đối soát thư thủ công và mẫu đánh giá lập sẵn."
+M7-01,Lộ trình,M7,"Quản trị, báo cáo và bảo vệ dữ liệu","Final §25, §35 · đình chỉ, khiếu nại, thống kê, nhật ký, phục hồi quyền.",Chưa làm,,
+M8-01,Lộ trình,M8,"Hồi quy, đo chất lượng, đóng gói và demo","Final §25, §35 · T01–74, T77–80, đo độ trễ và chạy lại demo sạch.",Chưa làm,,
+AI-01,Lộ trình,AI Foundation,So sánh và chọn embedding Việt – Anh cho M2–M5,"DB 02 §11 · đo ít nhất hai mô hình trên JD giả lập, kiểm tra kích thước và truy vấn không dấu.",Đã xong,2026-12-28,"docs/ai/retrieval.json · thử E5 và MiniLM trên 30 truy vấn. Chọn MiniLM 384 chiều cho vòng phát triển, Recall@10 riêng 0,90."
+AI-02,Lộ trình,AI Foundation,Chọn LLM và mô hình xếp hạng lại,"Final §21–23, P31–32 · thử cục bộ, đối chiếu nguồn và chế độ tắt mô hình.",Đã xong,2026-12-28,"docs/ai/README.md · thử mMARCO top 15, Qwen 0.5B và 1.5B. Chọn 1.5B prompt v3 cho thử nghiệm nền. Chưa bật trong sản phẩm."
+AI-03,Lộ trình,AI Foundation,Thiết kế RAG và dữ liệu vector,"SYS §09 và §14–15, DB 02 nhóm 10–11 · kiểm tra phiên bản, quyền, truy vấn và dự phòng.",Đã xong,2026-12-28,"docs/ai/architecture.md · xác minh phương án bằng bảng tạm PostgreSQL, pgvector 384, lọc phiên bản, quyền, thu hồi và từ khóa dự phòng."
+AI-04,Lộ trình,AI Foundation,Đọc PDF và DOCX rồi chia đoạn có nguồn,"M2-01 và M4-01 · thử CV-017, gắn trang hoặc mục và báo phần chưa đọc.",Đã xong,2026-12-28,"V007, ParsingWorker và FastAPI nội bộ. CV-017 PDF 26 đoạn, DOCX 20 đoạn. pytest 8/8, OpenAPI khớp và Playwright kiểm tra nguồn, xác nhận, thu hồi."
+AI-05,Lộ trình,AI Foundation,Xây dựng dịch vụ embedding nội bộ,"M4-01 và M5-01 · xử lý theo lô, kiểm tra model_key và bỏ kết quả lỗi thời.",Đã xong,2026-12-29,"MiniLM CPU ONNX, FastAPI POST /internal/embeddings theo lô 1–32. pytest 11/11 với mô hình thật. MatchTest và jobs.spec.ts kiểm tra chuẩn L2, model_key, phiên bản, pgvector, dự phòng và quyền."
+AI-06,Lộ trình,AI Foundation,Tìm kiếm kết hợp và xếp hạng lại,"M5-01 · bộ lọc trước hai nhánh, RRF theo tin, T25–26 và T39–40.",Đã xong,2026-12-29,"V014 và docs/m5/README.md. Lọc chung, MiniLM, RRF, mMARCO tùy chọn và gợi ý theo quyền. JobTest 14/14, FastAPI 13/13 với hai mô hình thật, Playwright 24/24 có MiniLM. Đánh giá chất lượng riêng thuộc AI-07."
+AI-07,Lộ trình,AI Foundation,Bộ đánh giá hồi quy và chất lượng AI,"M4–M8 · J1–J6, kiểm tra quyền và nguồn, tập giữ riêng, chất lượng và độ trễ.",Chưa làm,,
+ADM-001,Thao tác,MVP,Tìm tài khoản,Final §76 · S27,Đã xong,2026-12-28,"company.spec.ts · tìm email đăng nhập, xem tư cách và lịch sử, khóa và mở khóa, phiên cũ bị từ chối."
+ADM-002,Thao tác,MVP,Xem tư cách,Final §76 · S27,Đã xong,2026-12-28,"company.spec.ts · tìm email đăng nhập, xem tư cách và lịch sử, khóa và mở khóa, phiên cũ bị từ chối."
+ADM-003,Thao tác,MVP,Khóa tư cách,Final §76 · S27,Đã xong,2026-12-28,"company.spec.ts · khóa tư cách ở S28, mất quyền đọc giấy tờ và quản lý công ty nhưng phiên tài khoản còn hiệu lực."
+ADM-004,Thao tác,MVP,Khóa tài khoản,Final §76 · S27,Đã xong,2026-12-28,"company.spec.ts · tìm email đăng nhập, xem tư cách và lịch sử, khóa và mở khóa, phiên cũ bị từ chối."
+ADM-005,Thao tác,MVP,Khôi phục,Final §76 · S27,Đã xong,2026-12-28,"company.spec.ts · tìm email đăng nhập, xem tư cách và lịch sử, khóa và mở khóa, phiên cũ bị từ chối."
+ADM-006,Thao tác,MVP,Xem lịch sử biện pháp,Final §76 · S27,Đã xong,2026-12-28,"company.spec.ts · tìm email đăng nhập, xem tư cách và lịch sử, khóa và mở khóa, phiên cũ bị từ chối."
+ADM-007,Thao tác,MVP,Hàng chờ,Final §76 · S28,Đã xong,2026-12-28,"company.spec.ts · hàng chờ S28, kiểm tra quyền tải PDF, yêu cầu bổ sung, duyệt bản gửi lại."
+ADM-008,Thao tác,MVP,Đối chiếu giấy tờ,Final §76 · S28,Đã xong,2026-12-28,"company.spec.ts · hàng chờ S28, kiểm tra quyền tải PDF, yêu cầu bổ sung, duyệt bản gửi lại."
+ADM-009,Thao tác,MVP,Kiểm tra trùng,Final §76 · S28,Chưa làm,,
+ADM-010,Thao tác,MVP,Yêu cầu bổ sung,Final §76 · S28,Đã xong,2026-12-28,"company.spec.ts · hàng chờ S28, kiểm tra quyền tải PDF, yêu cầu bổ sung, duyệt bản gửi lại."
+ADM-011,Thao tác,MVP,Xác minh,Final §76 · S28,Đã xong,2026-12-28,"company.spec.ts · hàng chờ S28, kiểm tra quyền tải PDF, yêu cầu bổ sung, duyệt bản gửi lại."
+ADM-012,Thao tác,MVP,Từ chối có lý do,Final §76 · S28,Đã xong,2026-12-28,"CompanyTest · từ chối có lý do, giữ bản pháp lý đã duyệt, sửa đổi và đình chỉ, phục hồi độc lập."
+ADM-013,Thao tác,MVP,Duyệt thay đổi pháp lý,Final §76 · S28,Đã xong,2026-12-28,"CompanyTest · từ chối có lý do, giữ bản pháp lý đã duyệt, sửa đổi và đình chỉ, phục hồi độc lập."
+ADM-014,Thao tác,MVP,Đình chỉ công ty,Final §76 · S28,Đã xong,2026-12-28,"CompanyTest · từ chối có lý do, giữ bản pháp lý đã duyệt, sửa đổi và đình chỉ, phục hồi độc lập."
+ADM-015,Thao tác,MVP,Khôi phục hoạt động,Final §76 · S28,Đã xong,2026-12-28,"CompanyTest · từ chối có lý do, giữ bản pháp lý đã duyệt, sửa đổi và đình chỉ, phục hồi độc lập."
+ADM-016,Thao tác,MVP,Duyệt chuyển giao,Final §76 · S28,Đã xong,2026-12-28,"company.spec.ts · xem người phụ trách, yêu cầu chuyển, nộp chứng từ và duyệt. T20 còn chờ phần đơn."
+ADM-017,Thao tác,MVP,Lọc hàng chờ,Final §77 · S29,Đã xong,2026-12-28,"JobTest và jobs.spec.ts · lọc hàng chờ, so sánh v1/v2, trả sửa, từ chối, duyệt và chặn bản đã rút."
+ADM-018,Thao tác,MVP,So sánh phiên bản,Final §77 · S29,Đã xong,2026-12-28,"JobTest và jobs.spec.ts · lọc hàng chờ, so sánh v1/v2, trả sửa, từ chối, duyệt và chặn bản đã rút."
+ADM-019,Thao tác,MVP,Kiểm tra cảnh báo,Final §77 · S29,Chờ kiểm tra,2026-12-29,ExperienceCheck và jobs.spec.ts · cảnh báo theo quy tắc dẫn hai đoạn mâu thuẫn về kinh nghiệm ở bước xem trước và duyệt. Chưa có đánh giá JD bằng mô hình sinh.
+ADM-020,Thao tác,MVP,Trả sửa,Final §77 · S29,Đã xong,2026-12-28,"JobTest và jobs.spec.ts · lọc hàng chờ, so sánh v1/v2, trả sửa, từ chối, duyệt và chặn bản đã rút."
+ADM-021,Thao tác,MVP,Từ chối,Final §77 · S29,Đã xong,2026-12-28,"JobTest và jobs.spec.ts · lọc hàng chờ, so sánh v1/v2, trả sửa, từ chối, duyệt và chặn bản đã rút."
+ADM-022,Thao tác,MVP,Duyệt công bố,Final §77 · S29,Đã xong,2026-12-28,"JobTest và jobs.spec.ts · lọc hàng chờ, so sánh v1/v2, trả sửa, từ chối, duyệt và chặn bản đã rút."
+ADM-023,Thao tác,MVP,Duyệt gia hạn,Final §77 · S29,Đã xong,2026-12-28,"JobTest · quyền JOB_EXTEND riêng, giữ tạm dừng, đình chỉ độc lập, gỡ không tự gia hạn. Chưa tích hợp hồ sơ xử lý phản ánh."
+ADM-024,Thao tác,MVP,Đình chỉ tin,Final §77 · S29,Đã xong,2026-12-28,"JobTest · quyền JOB_EXTEND riêng, giữ tạm dừng, đình chỉ độc lập, gỡ không tự gia hạn. Chưa tích hợp hồ sơ xử lý phản ánh."
+ADM-025,Thao tác,MVP,Khôi phục tin hợp lệ,Final §77 · S29,Đã xong,2026-12-28,"JobTest · quyền JOB_EXTEND riêng, giữ tạm dừng, đình chỉ độc lập, gỡ không tự gia hạn. Chưa tích hợp hồ sơ xử lý phản ánh."
+ADM-026,Thao tác,MVP,Tiếp nhận báo cáo,Final §77 · S30,Chưa làm,,
+ADM-027,Thao tác,MVP,Phân loại,Final §77 · S30,Chưa làm,,
+ADM-028,Thao tác,MVP,Gộp báo cáo trùng,Final §77 · S30,Chưa làm,,
+ADM-029,Thao tác,MVP,Yêu cầu bổ sung,Final §77 · S30,Chưa làm,,
+ADM-030,Thao tác,MVP,Ghi nhận kết luận,Final §77 · S30,Chưa làm,,
+ADM-031,Thao tác,MVP,Thông báo kết quả,Final §77 · S30,Chưa làm,,
+ADM-032,Thao tác,MVP,Xem xét lại,Final §77 · S30,Chưa làm,,
+ADM-033,Thao tác,MVP,Quản lý vị trí,Final §78 · S31,Chưa làm,,
+ADM-034,Thao tác,MVP,Cấp bậc,Final §78 · S31,Chưa làm,,
+ADM-035,Thao tác,MVP,Loại hình làm việc,Final §78 · S31,Chưa làm,,
+ADM-036,Thao tác,MVP,Địa điểm,Final §78 · S31,Chưa làm,,
+ADM-037,Thao tác,MVP,Kỹ năng chuẩn,Final §78 · S31,Chưa làm,,
+ADM-038,Thao tác,MVP,Tên tương đương,Final §78 · S31,Chưa làm,,
+ADM-039,Thao tác,MVP,Duyệt kỹ năng mới,Final §78 · S31,Chưa làm,,
+ADM-040,Thao tác,MVP,Vô hiệu mục và lưu lịch sử,Final §78 · S31,Chưa làm,,
+ADM-041,Thao tác,MVP,Hàng đợi yêu cầu dữ liệu,Final §78 · S32,Chưa làm,,
+ADM-042,Thao tác,MVP,Kiểm tra danh tính,Final §78 · S32,Chưa làm,,
+ADM-043,Thao tác,MVP,Phân loại bản sao,Final §78 · S32,Chưa làm,,
+ADM-044,Thao tác,MVP,Ghi kết quả xử lý,Final §78 · S32,Chưa làm,,
+ADM-045,Thao tác,MVP,Thông báo kết quả,Final §78 · S32,Chưa làm,,
+ADM-046,Thao tác,MVP,Xem tiến độ,Final §79 · S33,Chưa làm,,
+ADM-047,Thao tác,MVP,Xem lỗi đã lược dữ liệu,Final §79 · S33,Chưa làm,,
+ADM-048,Thao tác,MVP,Thử lại,Final §79 · S33,Chưa làm,,
+ADM-049,Thao tác,MVP,Kiểm soát hạn mức,Final §79 · S33,Chưa làm,,
+ADM-050,Thao tác,MVP,Bật tắt rerank,Final §79 · S33,Đã xong,2026-12-29,"JobTest · từ chối khi thiếu SEARCH_RANKING, bật tắt theo phiên bản, ghi Audit. Cấu hình mặc định tắt."
+ADM-051,Thao tác,MVP,Xem kết quả kiểm thử,Final §79 · S33,Chưa làm,,
+ADM-052,Thao tác,GĐ 2,Quản lý phiên bản prompt,Final §79 · S33,Chưa làm,,
+ADM-053,Thao tác,GĐ 2,Chuyển và hoàn tác model,Final §79 · S33,Chưa làm,,
+ADM-054,Thao tác,MVP,Dashboard quản trị,Final §79 · S34,Chưa làm,,
+ADM-055,Thao tác,MVP,Lọc nhật ký,Final §79 · S34,Chưa làm,,
+ADM-056,Thao tác,MVP,Xem sự kiện,Final §79 · S34,Chưa làm,,
+ADM-057,Thao tác,MVP,Kiểm tra lỗi thông báo,Final §79 · S34,Chưa làm,,
+ADM-058,Thao tác,MVP,Gửi lại có kiểm soát,Final §79 · S34,Chưa làm,,
+ADM-059,Thao tác,GĐ 2,Xuất thống kê tổng hợp,Final §79 · S34,Chưa làm,,
+ADM-060,Thao tác,MVP,Duyệt và hoàn tác quan hệ kỹ năng,Final §80 · S31,Chưa làm,,
+ADM-061,Thao tác,MVP,Xử lý doanh nghiệp khuyết người phụ trách,Final §80 · S28,Chờ kiểm tra,2026-12-28,Thu quyền và tạo yêu cầu khuyết người đã thử. T71 cần bộ dữ liệu ứng tuyển M3.
+ADM-062,Thao tác,MVP,Rà soát các lớp đình chỉ và khôi phục,Final §80 · S27–30,Chưa làm,,
+CAN-001,Thao tác,MVP,Xem hồ sơ,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts trên Edge · hồ sơ, ảnh, giới thiệu, sửa kinh nghiệm, mục tiêu, trạng thái tìm việc và tiến độ 100% khi đủ sáu phần."
+CAN-002,Thao tác,MVP,Sửa thông tin,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts trên Edge · hồ sơ, ảnh, giới thiệu, sửa kinh nghiệm, mục tiêu, trạng thái tìm việc và tiến độ 100% khi đủ sáu phần."
+CAN-003,Thao tác,MVP,Đổi ảnh đại diện,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts trên Edge · hồ sơ, ảnh, giới thiệu, sửa kinh nghiệm, mục tiêu, trạng thái tìm việc và tiến độ 100% khi đủ sáu phần."
+CAN-004,Thao tác,MVP,Giới thiệu cá nhân,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts trên Edge · hồ sơ, ảnh, giới thiệu, sửa kinh nghiệm, mục tiêu, trạng thái tìm việc và tiến độ 100% khi đủ sáu phần."
+CAN-005,Thao tác,MVP,Học vấn,Final §55 · S04–06,Đã xong,2026-12-28,"ProfileController và CandidatePage · candidate.spec.ts ghi qua API và đọc lại đủ EDUCATION, CERTIFICATE, LANGUAGE, LINK."
+CAN-006,Thao tác,MVP,Kinh nghiệm,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts trên Edge · hồ sơ, ảnh, giới thiệu, sửa kinh nghiệm, mục tiêu, trạng thái tìm việc và tiến độ 100% khi đủ sáu phần."
+CAN-007,Thao tác,MVP,Kỹ năng,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts · chuẩn hóa postgres thành PostgreSQL, xác nhận Java từ CV. LibraryTest phân biệt JavaScript và Java."
+CAN-008,Thao tác,MVP,Dự án,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts · bấm nguồn Spring Boot, xác nhận thêm dự án SLAS từ đoạn CV và kiểm tra hồ sơ. Từng mục do ứng viên xác nhận."
+CAN-009,Thao tác,MVP,Chứng chỉ,Final §55 · S04–06,Đã xong,2026-12-28,"ProfileController và CandidatePage · candidate.spec.ts ghi qua API và đọc lại đủ EDUCATION, CERTIFICATE, LANGUAGE, LINK."
+CAN-010,Thao tác,MVP,Ngoại ngữ,Final §55 · S04–06,Đã xong,2026-12-28,"ProfileController và CandidatePage · candidate.spec.ts ghi qua API và đọc lại đủ EDUCATION, CERTIFICATE, LANGUAGE, LINK."
+CAN-011,Thao tác,MVP,Liên kết cá nhân,Final §55 · S04–06,Đã xong,2026-12-28,"ProfileController và CandidatePage · candidate.spec.ts ghi qua API và đọc lại đủ EDUCATION, CERTIFICATE, LANGUAGE, LINK."
+CAN-012,Thao tác,MVP,Nhu cầu tìm việc,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts trên Edge · hồ sơ, ảnh, giới thiệu, sửa kinh nghiệm, mục tiêu, trạng thái tìm việc và tiến độ 100% khi đủ sáu phần."
+CAN-013,Thao tác,MVP,Trạng thái tìm việc,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts trên Edge · hồ sơ, ảnh, giới thiệu, sửa kinh nghiệm, mục tiêu, trạng thái tìm việc và tiến độ 100% khi đủ sáu phần."
+CAN-014,Thao tác,MVP,Tiến độ hồ sơ,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts trên Edge · hồ sơ, ảnh, giới thiệu, sửa kinh nghiệm, mục tiêu, trạng thái tìm việc và tiến độ 100% khi đủ sáu phần."
+CAN-015,Thao tác,MVP,Cập nhật từ CV có xác nhận,Final §55 · S04–06,Đã xong,2026-12-28,"candidate.spec.ts · bấm nguồn Spring Boot, xác nhận thêm dự án SLAS từ đoạn CV và kiểm tra hồ sơ. Từng mục do ứng viên xác nhận."
+CAN-016,Thao tác,MVP,Quyền riêng tư,Final §55 · S04–06,Chưa làm,,
+CAN-017,Thao tác,MVP,Tùy chọn thông báo,Final §55 · S04–06,Chưa làm,,
+CAN-018,Thao tác,MVP,Chuyển không gian,Final §55 · S04–06,Đã xong,2026-12-28,"account.spec.ts · đổi sang Candidate đã cấp, khóa mã phiên cũ và chặn quyền chưa cấp."
+CAN-019,Thao tác,MVP,Tải lên CV,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts · tải, đổi tên, xem văn bản DOCX, so từng byte PDF, gỡ CV và từ chối truy cập từ tài khoản khác."
+CAN-020,Thao tác,MVP,Danh sách CV,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts · tải, đổi tên, xem văn bản DOCX, so từng byte PDF, gỡ CV và từ chối truy cập từ tài khoản khác."
+CAN-021,Thao tác,MVP,Xem trước,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts · tải, đổi tên, xem văn bản DOCX, so từng byte PDF, gỡ CV và từ chối truy cập từ tài khoản khác."
+CAN-022,Thao tác,MVP,Đổi tên,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts · tải, đổi tên, xem văn bản DOCX, so từng byte PDF, gỡ CV và từ chối truy cập từ tài khoản khác."
+CAN-023,Thao tác,MVP,Tải xuống CV của mình,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts · tải, đổi tên, xem văn bản DOCX, so từng byte PDF, gỡ CV và từ chối truy cập từ tài khoản khác."
+CAN-024,Thao tác,MVP,Gỡ khỏi thư viện,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts · tải, đổi tên, xem văn bản DOCX, so từng byte PDF, gỡ CV và từ chối truy cập từ tài khoản khác."
+CAN-025,Thao tác,MVP,Đặt mặc định,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts và LibraryTest · thêm DOCX vẫn giữ mặc định PDF, đối chiếu hai phiên bản bất biến và xử lý cập nhật đồng thời."
+CAN-026,Thao tác,MVP,Thêm phiên bản,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts và LibraryTest · thêm DOCX vẫn giữ mặc định PDF, đối chiếu hai phiên bản bất biến và xử lý cập nhật đồng thời."
+CAN-027,Thao tác,MVP,Lịch sử phiên bản,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts và LibraryTest · thêm DOCX vẫn giữ mặc định PDF, đối chiếu hai phiên bản bất biến và xử lý cập nhật đồng thời."
+CAN-028,Thao tác,MVP,Chọn bản nộp,Final §56 · S07–08,Đã xong,2026-12-28,"jobs.spec.ts · chọn CV v2, tải DOCX trong luồng ứng tuyển, xem trước, xác nhận riêng từng lần gửi và nhận mã đơn."
+CAN-029,Thao tác,MVP,Tiến độ AI,Final §56 · S07–08,Đã xong,2026-12-28,"candidate.spec.ts và test_resumes.py · theo dõi tác vụ đọc CV, xem đoạn nguồn, cảnh báo trang lỗi và thu hồi riêng từng phiên bản."
+CAN-030,Thao tác,MVP,Phân tích lại,Final §56 · S07–08,Chờ kiểm tra,2026-12-28,Có nút thử lại sau FAILED. Chưa xác minh đầy đủ yêu cầu phân tích lại ở M4.
+CAN-031,Thao tác,MVP,Đơn đã dùng CV,Final §56 · S07–08,Chờ kiểm tra,2026-12-28,Đã có liên kết theo mã phiên bản trên thư viện và API lọc resume. Cần thử nhiều tin cùng một CV.
+CAN-032,Thao tác,GĐ 2,So sánh hai phiên bản,Final §56 · S07–08,Chưa làm,,
+CAN-033,Thao tác,MVP,Trích xuất dữ liệu,Final §57 · S08,Đã xong,2026-12-28,"candidate.spec.ts và test_resumes.py · theo dõi tác vụ đọc CV, xem đoạn nguồn, cảnh báo trang lỗi và thu hồi riêng từng phiên bản."
+CAN-034,Thao tác,MVP,Chuẩn hóa kỹ năng,Final §57 · S08,Đã xong,2026-12-28,"candidate.spec.ts · chuẩn hóa postgres thành PostgreSQL, xác nhận Java từ CV. LibraryTest phân biệt JavaScript và Java."
+CAN-035,Thao tác,MVP,Đánh giá CV,Final §57 · S08,Chưa làm,,
+CAN-036,Thao tác,MVP,Gợi ý sửa từng đoạn,Final §57 · S08,Chưa làm,,
+CAN-037,Thao tác,MVP,Lịch sử AI,Final §57 · S08,Chưa làm,,
+CAN-038,Thao tác,MVP,Phản hồi AI,Final §57 · S08,Chưa làm,,
+CAN-039,Thao tác,MVP,Tìm việc,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"JobTest và jobs.spec.ts · từ khóa, ngữ nghĩa, bộ lọc dùng chung, trích đoạn JD đúng phiên bản và dự phòng khi chưa có vector."
+CAN-040,Thao tác,MVP,Lọc nâng cao,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"JobTest và jobs.spec.ts · từ khóa, ngữ nghĩa, bộ lọc dùng chung, trích đoạn JD đúng phiên bản và dự phòng khi chưa có vector."
+CAN-041,Thao tác,MVP,Tìm theo nghĩa,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"JobTest và jobs.spec.ts · từ khóa, ngữ nghĩa, bộ lọc dùng chung, trích đoạn JD đúng phiên bản và dự phòng khi chưa có vector."
+CAN-042,Thao tác,MVP,Gợi ý cá nhân,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"jobs.spec.ts và JobTest · cấp, thu quyền JOB_RECOMMENDATION, xem lý do, nguồn JD, giới hạn hồ sơ và cảnh báo đến văn phòng."
+CAN-043,Thao tác,MVP,Giải thích gợi ý,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"jobs.spec.ts và JobTest · cấp, thu quyền JOB_RECOMMENDATION, xem lý do, nguồn JD, giới hạn hồ sơ và cảnh báo đến văn phòng."
+CAN-044,Thao tác,MVP,Tin tương tự,"Final §58 · S01–03, S09",Chưa làm,,
+CAN-045,Thao tác,MVP,Lưu việc,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"jobs.spec.ts và JobTest · lưu và xem danh sách riêng theo tài khoản. Cho bỏ lưu, ẩn tin, bỏ ẩn công ty và kiểm tra lại điều kiện công khai."
+CAN-046,Thao tác,MVP,Quản lý việc đã lưu,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"jobs.spec.ts và JobTest · lưu và xem danh sách riêng theo tài khoản. Cho bỏ lưu, ẩn tin, bỏ ẩn công ty và kiểm tra lại điều kiện công khai."
+CAN-047,Thao tác,MVP,Theo dõi công ty,"Final §58 · S01–03, S09",Chưa làm,,
+CAN-048,Thao tác,MVP,Quản lý theo dõi,"Final §58 · S01–03, S09",Chưa làm,,
+CAN-049,Thao tác,MVP,Lịch sử tìm kiếm,"Final §58 · S01–03, S09",Chưa làm,,
+CAN-050,Thao tác,MVP,Tin vừa xem,"Final §58 · S01–03, S09",Chưa làm,,
+CAN-051,Thao tác,MVP,Lưu bộ lọc,"Final §58 · S01–03, S09",Chưa làm,,
+CAN-052,Thao tác,GĐ 2,Thông báo việc phù hợp định kỳ,"Final §58 · S01–03, S09",Chưa làm,,
+CAN-053,Thao tác,MVP,Ẩn việc,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"JobTest và jobs.spec.ts · ẩn tin hoặc công ty có lý do, kiểm tra lại sau khi tải trang, hoàn tác và tách tài khoản."
+CAN-054,Thao tác,MVP,Phản hồi gợi ý,"Final §58 · S01–03, S09",Đã xong,2026-12-29,"jobs.spec.ts · ghi nhận phản hồi theo tin, xác nhận trạng thái hữu ích. Chưa tự đổi trọng số theo phản hồi."
+CAN-055,Thao tác,MVP,Chọn CV và JD,Final §59 · S10,Đã xong,2026-12-29,"jobs.spec.ts và MatchTest · chọn CV, đối chiếu nhóm yêu cầu, xem nguồn PDF, phân biệt thiếu bằng chứng và chưa đọc đủ. CV cá nhân cần quyền đọc và quyền đối chiếu riêng."
+CAN-056,Thao tác,MVP,Phân tích yêu cầu,Final §59 · S10,Đã xong,2026-12-29,"jobs.spec.ts và MatchTest · chọn CV, đối chiếu nhóm yêu cầu, xem nguồn PDF, phân biệt thiếu bằng chứng và chưa đọc đủ. CV cá nhân cần quyền đọc và quyền đối chiếu riêng."
+CAN-057,Thao tác,MVP,Đối chiếu kỹ năng,Final §59 · S10,Đã xong,2026-12-29,"jobs.spec.ts và MatchTest · chọn CV, đối chiếu nhóm yêu cầu, xem nguồn PDF, phân biệt thiếu bằng chứng và chưa đọc đủ. CV cá nhân cần quyền đọc và quyền đối chiếu riêng."
+CAN-058,Thao tác,MVP,Đối chiếu kinh nghiệm,Final §59 · S10,Chờ kiểm tra,2026-12-29,"Nhận biết JD ghi rõ không yêu cầu kinh nghiệm, cảnh báo điều kiện mâu thuẫn. Chưa tổng hợp kỳ làm việc hay kiểm tra thâm niên."
+CAN-059,Thao tác,MVP,Đối chiếu học vấn và chứng chỉ,Final §59 · S10,Chưa làm,,
+CAN-060,Thao tác,MVP,Mở bằng chứng,Final §59 · S10,Đã xong,2026-12-29,"jobs.spec.ts và MatchTest · chọn CV, đối chiếu nhóm yêu cầu, xem nguồn PDF, phân biệt thiếu bằng chứng và chưa đọc đủ. CV cá nhân cần quyền đọc và quyền đối chiếu riêng."
+CAN-061,Thao tác,MVP,Xem mục chưa có bằng chứng,Final §59 · S10,Đã xong,2026-12-29,"jobs.spec.ts và MatchTest · chọn CV, đối chiếu nhóm yêu cầu, xem nguồn PDF, phân biệt thiếu bằng chứng và chưa đọc đủ. CV cá nhân cần quyền đọc và quyền đối chiếu riêng."
+CAN-062,Thao tác,MVP,Gợi ý chỉnh theo JD,Final §59 · S10,Chưa làm,,
+CAN-063,Thao tác,MVP,Lịch sử đối chiếu,Final §59 · S10,Chờ kiểm tra,2026-12-29,Thư viện liệt kê các cặp còn quyền và cho thu hồi. Mở lại kết quả từ tin đang nhận hồ sơ. Chưa có màn hình lịch sử riêng.
+CAN-064,Thao tác,MVP,Đổi bản CV để phân tích,Final §59 · S10,Đã xong,2026-12-29,"jobs.spec.ts và MatchTest · chọn CV, đối chiếu nhóm yêu cầu, xem nguồn PDF, phân biệt thiếu bằng chứng và chưa đọc đủ. CV cá nhân cần quyền đọc và quyền đối chiếu riêng."
+CAN-065,Thao tác,MVP,Ứng tuyển,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · chọn CV v2, tải DOCX trong luồng ứng tuyển, xem trước, xác nhận riêng từng lần gửi và nhận mã đơn."
+CAN-066,Thao tác,MVP,Chọn CV,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · chọn CV v2, tải DOCX trong luồng ứng tuyển, xem trước, xác nhận riêng từng lần gửi và nhận mã đơn."
+CAN-067,Thao tác,MVP,Tải CV mới lúc nộp,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · chọn CV v2, tải DOCX trong luồng ứng tuyển, xem trước, xác nhận riêng từng lần gửi và nhận mã đơn."
+CAN-068,Thao tác,MVP,Thư giới thiệu,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · chọn CV v2, tải DOCX trong luồng ứng tuyển, xem trước, xác nhận riêng từng lần gửi và nhận mã đơn."
+CAN-069,Thao tác,GĐ 2,AI viết thư giới thiệu,"Final §60 · S02, S11–12",Chưa làm,,
+CAN-070,Thao tác,MVP,Xem trước,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · chọn CV v2, tải DOCX trong luồng ứng tuyển, xem trước, xác nhận riêng từng lần gửi và nhận mã đơn."
+CAN-071,Thao tác,MVP,Xác nhận nộp,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · chọn CV v2, tải DOCX trong luồng ứng tuyển, xem trước, xác nhận riêng từng lần gửi và nhận mã đơn."
+CAN-072,Thao tác,MVP,Danh sách đơn,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · danh sách Đơn đã gửi, lọc APPLIED, xem liên hệ, CV, JD và mốc đã nhận. Trạng thái kế tiếp thuộc M3-02."
+CAN-073,Thao tác,MVP,Lọc đơn,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · danh sách Đơn đã gửi, lọc APPLIED, xem liên hệ, CV, JD và mốc đã nhận. Trạng thái kế tiếp thuộc M3-02."
+CAN-074,Thao tác,MVP,Chi tiết đơn,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · danh sách Đơn đã gửi, lọc APPLIED, xem liên hệ, CV, JD và mốc đã nhận. Trạng thái kế tiếp thuộc M3-02."
+CAN-075,Thao tác,MVP,Xem trạng thái,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · danh sách Đơn đã gửi, lọc APPLIED, xem liên hệ, CV, JD và mốc đã nhận. Trạng thái kế tiếp thuộc M3-02."
+CAN-076,Thao tác,MVP,Dòng thời gian,"Final §60 · S02, S11–12",Đã xong,2026-12-28,"jobs.spec.ts · danh sách Đơn đã gửi, lọc APPLIED, xem liên hệ, CV, JD và mốc đã nhận. Trạng thái kế tiếp thuộc M3-02."
+CAN-077,Thao tác,MVP,Rút đơn,"Final §60 · S02, S11–12",Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · rút, nộp lại, thay CV ở APPLIED, kiểm tra phiên bản, liên kết hai mã và khóa đường dẫn cũ."
+CAN-078,Thao tác,MVP,Nộp lại sau rút,"Final §60 · S02, S11–12",Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · rút, nộp lại, thay CV ở APPLIED, kiểm tra phiên bản, liên kết hai mã và khóa đường dẫn cũ."
+CAN-079,Thao tác,MVP,Xem kết quả,"Final §60 · S02, S11–12",Chưa làm,,
+CAN-080,Thao tác,MVP,Báo cáo tin,"Final §60 · S02, S11–12",Chưa làm,,
+CAN-081,Thao tác,MVP,Danh sách lịch,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+CAN-082,Thao tác,MVP,Chi tiết lịch,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+CAN-083,Thao tác,MVP,Xác nhận lịch,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+CAN-084,Thao tác,MVP,Từ chối lịch,Final §61 · S13–15,Đã xong,2026-12-29,SubmissionTest · từ chối vòng hai giữ kết quả vòng một và đơn ở INTERVIEWED.
+CAN-085,Thao tác,MVP,Đề nghị đổi lịch,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+CAN-086,Thao tác,MVP,Lịch dạng tháng,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+CAN-087,Thao tác,MVP,Nhắc lịch,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts · chỉnh mốc của lịch giả lập, cả hai vai trò nhận nhắc trong hộp thư và Mailpit. Ẩn nhắc cũ khi có yêu cầu đổi giờ."
+CAN-088,Thao tác,MVP,Lịch sử phỏng vấn,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+CAN-089,Thao tác,MVP,Kết quả được công bố,Final §61 · S13–15,Đã xong,2026-12-29,"SubmissionTest · ghi hoàn thành sau buổi đã xác nhận. Ứng viên chỉ thấy phản hồi công bố, không nhận nhận xét nội bộ hoặc tiêu chí."
+CAN-090,Thao tác,MVP,Xem đề nghị,Final §61 · S13–15,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · soạn, lưu và xem trước bản riêng theo đơn, thử tệp PDF, gửi đúng phiên bản JD và nhận lời trên web. Giữ nguyên nội dung đã gửi."
+CAN-091,Thao tác,MVP,Chấp nhận đề nghị,Final §61 · S13–15,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · soạn, lưu và xem trước bản riêng theo đơn, thử tệp PDF, gửi đúng phiên bản JD và nhận lời trên web. Giữ nguyên nội dung đã gửi."
+CAN-092,Thao tác,MVP,Từ chối đề nghị,Final §61 · S13–15,Đã xong,2026-12-29,"SubmissionTest · từ chối kết thúc đơn. Nhận lời chỉ sang OFFER_ACCEPTED, công ty xác nhận tuyển một lần khi không có yêu cầu hủy."
+CAN-093,Thao tác,MVP,Thông báo,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên hai màn hình · tải hộp thư riêng, cập nhật SSE sau thao tác đọc từ API, đọc tất cả, mở đơn theo quyền, chọn kênh email theo vai trò, kiểm tra Mailpit và phát lại sự kiện."
+CAN-094,Thao tác,MVP,Đánh dấu đã đọc,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên hai màn hình · tải hộp thư riêng, cập nhật SSE sau thao tác đọc từ API, đọc tất cả, mở đơn theo quyền, chọn kênh email theo vai trò, kiểm tra Mailpit và phát lại sự kiện."
+CAN-095,Thao tác,MVP,Đọc tất cả,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên hai màn hình · tải hộp thư riêng, cập nhật SSE sau thao tác đọc từ API, đọc tất cả, mở đơn theo quyền, chọn kênh email theo vai trò, kiểm tra Mailpit và phát lại sự kiện."
+CAN-096,Thao tác,MVP,Email sự kiện,Final §61 · S13–15,Đã xong,2026-12-29,"jobs.spec.ts trên hai màn hình · tải hộp thư riêng, cập nhật SSE sau thao tác đọc từ API, đọc tất cả, mở đơn theo quyền, chọn kênh email theo vai trò, kiểm tra Mailpit và phát lại sự kiện."
+CAN-097,Thao tác,GĐ 2,Đồng bộ Google Calendar,Final §61 · S13–15,Chưa làm,,
+CAN-098,Thao tác,GĐ 2,Chatbot tìm việc,Final §62 · S16,Chưa làm,,
+CAN-099,Thao tác,GĐ 2,Chat với CV,Final §62 · S16,Chưa làm,,
+CAN-100,Thao tác,GĐ 2,Chat với JD,Final §62 · S16,Chưa làm,,
+CAN-101,Thao tác,GĐ 2,Sinh câu hỏi,Final §62 · S16,Chưa làm,,
+CAN-102,Thao tác,GĐ 2,Luyện phỏng vấn,Final §62 · S16,Chưa làm,,
+CAN-103,Thao tác,GĐ 2,Phản hồi câu trả lời,Final §62 · S16,Chưa làm,,
+CAN-104,Thao tác,GĐ 2,Lịch sử luyện tập,Final §62 · S16,Chưa làm,,
+CAN-105,Thao tác,GĐ 3,Lộ trình học,Final §62 · S16,Chưa làm,,
+CAN-106,Thao tác,GĐ 2,Gợi ý kỹ năng,Final §62 · S16,Chưa làm,,
+CAN-107,Thao tác,GĐ 2,Quản lý hội thoại,Final §62 · S16,Chưa làm,,
+CAN-108,Thao tác,GĐ 3,Trợ lý nhiều bước,Final §62 · S16,Chưa làm,,
+CAN-109,Thao tác,MVP,Tổng quan và việc cần làm,Final §63 · S05,Chưa làm,,
+CAN-110,Thao tác,MVP,Đặt mục tiêu và chế độ gợi ý,"Final §63 · S06, S09",Đã xong,2026-12-29,"CandidatePage và JobTest · mục tiêu, hiện tại hoặc kết hợp. Thử chuyển Java sang AI, giữ lương bắt buộc và lịch sử đã khai."
+CAN-111,Thao tác,MVP,Xem các nguồn của kỹ năng,"Final §63 · S08, S10",Chưa làm,,
+CAN-112,Thao tác,MVP,Chọn khả năng bắt đầu và di chuyển,Final §63 · S06,Chưa làm,,
+CAN-113,Thao tác,MVP,Thống kê từng bản CV,Final §63 · S07,Chưa làm,,
+CAN-114,Thao tác,MVP,Cấp và thu hồi quyền AI theo mục đích,"Final §63 · S06, S11–12",Chờ kiểm tra,2026-12-29,"Đã thử CV_PARSING, CV_JD_MATCHING, RECRUITER_ANALYSIS và JOB_RECOMMENDATION. JobTest chặn gợi ý khi thu quyền giữa lượt xử lý. Còn CV_IMPROVEMENT và MODEL_EVALUATION."
+CAN-115,Thao tác,MVP,Phân tích kỹ năng của nhóm tin,Final §63 · S09,Chưa làm,,
+CAN-116,Thao tác,MVP,Xem và xác nhận các kỳ kinh nghiệm,Final §63 · S08,Chưa làm,,
+CAN-117,Thao tác,MVP,Chọn lý do ẩn tin hoặc công ty và hoàn tác,Final §63 · S09,Đã xong,2026-12-29,"JobTest và jobs.spec.ts · ẩn tin hoặc công ty có lý do, kiểm tra lại sau khi tải trang, hoàn tác và tách tài khoản."
+CAN-118,Thao tác,MVP,Xem khác biệt và phản hồi JD mới,Final §63 · S12,Đã xong,2026-12-29,"V010–V011, SubmissionTest và jobs.spec.ts · giảm trần lương, so sánh, giữ hoặc nhận JD mới, ghi lịch sử, Outbox và giữ nguyên bản nộp."
+CAN-119,Thao tác,MVP,Phản hồi yêu cầu tài liệu,Final §63 · S12,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · yêu cầu theo đơn, gửi tệp hoặc liên kết, xem DOCX, từ chối, hủy, hết hạn và chặn đường dẫn cũ."
+CAN-120,Thao tác,MVP,Thay nhanh CV bằng lượt nộp mới,Final §63 · S12,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · rút, nộp lại, thay CV ở APPLIED, kiểm tra phiên bản, liên kết hai mã và khóa đường dẫn cũ."
+CAN-121,Thao tác,MVP,Rút đơn sau Offer mất hiệu lực,"Final §63 · S12, S14",Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · thu hồi, hết hạn ngay cả khi đình chỉ, sang OFFER_REVIEW, gửi bản mới hoặc rút và nộp lại khi tin mở."
+CAN-122,Thao tác,MVP,Yêu cầu hoặc phản hồi hủy sau chấp nhận,Final §63 · S14,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · yêu cầu, phản hồi, rút, tranh chấp, hỗ trợ xác minh sau 72 giờ. Hủy giữ bản ACCEPTED và không tính HIRED."
+CAN-123,Thao tác,GĐ 2,So sánh nhiều việc,Final §63 · S35,Chưa làm,,
+CAN-124,Thao tác,GĐ 3,Xem dữ liệu mẫu thị trường IT,Final §63 · S36,Chưa làm,,
+GUE-01,Thao tác,MVP,Trang chủ,Final §54 · S01–04,Chưa làm,,
+GUE-02,Thao tác,MVP,Tìm việc,Final §54 · S01–04,Đã xong,2026-12-28,"jobs.spec.ts và JobTest · khách tìm không dấu, lọc kỹ năng, vị trí, địa điểm, lương, xem đúng bản đang tuyển. Chưa có truy xuất ngữ nghĩa."
+GUE-03,Thao tác,MVP,Lọc nâng cao,Final §54 · S01–04,Đã xong,2026-12-28,"jobs.spec.ts và JobTest · khách tìm không dấu, lọc kỹ năng, vị trí, địa điểm, lương, xem đúng bản đang tuyển. Chưa có truy xuất ngữ nghĩa."
+GUE-04,Thao tác,MVP,Danh sách tin,Final §54 · S01–04,Đã xong,2026-12-28,"jobs.spec.ts và JobTest · khách tìm không dấu, lọc kỹ năng, vị trí, địa điểm, lương, xem đúng bản đang tuyển. Chưa có truy xuất ngữ nghĩa."
+GUE-05,Thao tác,MVP,Chi tiết tin,Final §54 · S01–04,Đã xong,2026-12-28,"jobs.spec.ts và JobTest · khách tìm không dấu, lọc kỹ năng, vị trí, địa điểm, lương, xem đúng bản đang tuyển. Chưa có truy xuất ngữ nghĩa."
+GUE-06,Thao tác,MVP,Tin tương tự,Final §54 · S01–04,Chưa làm,,
+GUE-07,Thao tác,MVP,Danh sách công ty,Final §54 · S01–04,Chưa làm,,
+GUE-08,Thao tác,MVP,Tìm công ty,Final §54 · S01–04,Chưa làm,,
+GUE-09,Thao tác,MVP,Chi tiết công ty,Final §54 · S01–04,Chưa làm,,
+GUE-10,Thao tác,MVP,Việc theo kỹ năng,Final §54 · S01–04,Đã xong,2026-12-28,"jobs.spec.ts và JobTest · khách tìm không dấu, lọc kỹ năng, vị trí, địa điểm, lương, xem đúng bản đang tuyển. Chưa có truy xuất ngữ nghĩa."
+GUE-11,Thao tác,MVP,Việc theo địa điểm,Final §54 · S01–04,Đã xong,2026-12-28,"jobs.spec.ts và JobTest · khách tìm không dấu, lọc kỹ năng, vị trí, địa điểm, lương, xem đúng bản đang tuyển. Chưa có truy xuất ngữ nghĩa."
+GUE-12,Thao tác,MVP,Việc theo vị trí,Final §54 · S01–04,Đã xong,2026-12-28,"jobs.spec.ts và JobTest · khách tìm không dấu, lọc kỹ năng, vị trí, địa điểm, lương, xem đúng bản đang tuyển. Chưa có truy xuất ngữ nghĩa."
+GUE-13,Thao tác,MVP,Đăng ký Candidate,Final §54 · S01–04,Đã xong,2026-12-28,"account.spec.ts desktop · xác minh email, đăng ký CANDIDATE, chặn ADMIN."
+GUE-14,Thao tác,MVP,Đăng ký Recruiter,Final §54 · S01–04,Đã xong,2026-12-28,"account.spec.ts mobile · xác minh email, đăng ký RECRUITER, chưa cấp quyền công ty."
+GUE-15,Thao tác,MVP,Đăng nhập,Final §54 · S01–04,Đã xong,2026-12-28,"account.spec.ts · chuẩn hóa email, đăng nhập, chặn tài khoản khóa, đăng xuất và thu phiên."
+GUE-16,Thao tác,MVP,Đăng nhập Google,Final §54 · S01–04,Chờ kiểm tra,2026-12-28,GoogleLoginTest và AuthStoreTest đạt với dữ liệu giả. Chờ cấu hình OAuth web và thử chuyển hướng thật.
+GUE-17,Thao tác,MVP,Quên và đặt lại mật khẩu,Final §54 · S01–04,Đã xong,2026-12-28,"Mailpit và Playwright đạt. AuthStoreTest xác nhận 2 lần dùng đồng thời chỉ một lần thành công, thu phiên cũ."
+GUE-18,Thao tác,MVP,Giới thiệu,Final §54 · S01–04,Chưa làm,,
+GUE-19,Thao tác,MVP,Điều khoản và quyền riêng tư,Final §54 · S01–04,Chưa làm,,
+GUE-20,Thao tác,GĐ 2,Cẩm nang nghề nghiệp,Final §54 · Sau MVP,Chưa làm,,
+REC-001,Thao tác,MVP,Đăng ký Recruiter,"Final §64 · S04, S17",Đã xong,2026-12-28,"company.spec.ts · thêm vai trò từ Candidate, tạo và sửa hồ sơ, xác minh WORK qua Mailpit, từ chối dùng lại mã."
+REC-002,Thao tác,MVP,Tạo hồ sơ,"Final §64 · S04, S17",Đã xong,2026-12-28,"company.spec.ts · thêm vai trò từ Candidate, tạo và sửa hồ sơ, xác minh WORK qua Mailpit, từ chối dùng lại mã."
+REC-003,Thao tác,MVP,Xem hồ sơ,"Final §64 · S04, S17",Đã xong,2026-12-28,"company.spec.ts · thêm vai trò từ Candidate, tạo và sửa hồ sơ, xác minh WORK qua Mailpit, từ chối dùng lại mã."
+REC-004,Thao tác,MVP,Cập nhật hồ sơ,"Final §64 · S04, S17",Đã xong,2026-12-28,"company.spec.ts · thêm vai trò từ Candidate, tạo và sửa hồ sơ, xác minh WORK qua Mailpit, từ chối dùng lại mã."
+REC-005,Thao tác,MVP,Ảnh đại diện,"Final §64 · S04, S17",Chưa làm,,
+REC-006,Thao tác,MVP,Xác thực email công việc,"Final §64 · S04, S17",Đã xong,2026-12-28,"company.spec.ts · thêm vai trò từ Candidate, tạo và sửa hồ sơ, xác minh WORK qua Mailpit, từ chối dùng lại mã."
+REC-007,Thao tác,MVP,Chuyển không gian,"Final §64 · S04, S17",Đã xong,2026-12-28,"account.spec.ts · chuyển sang Recruiter đã cấp, thay mã phiên. T35 còn phần dữ liệu công ty."
+REC-008,Thao tác,MVP,Trạng thái xác minh,"Final §64 · S04, S17",Đã xong,2026-12-28,"company.spec.ts · thêm vai trò từ Candidate, tạo và sửa hồ sơ, xác minh WORK qua Mailpit, từ chối dùng lại mã."
+REC-009,Thao tác,MVP,Tùy chọn thông báo,"Final §64 · S04, S17",Chưa làm,,
+REC-010,Thao tác,MVP,Đăng ký công ty,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-011,Thao tác,MVP,Tra trùng,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-012,Thao tác,MVP,Xem thông tin,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-013,Thao tác,MVP,Cập nhật thông tin,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-014,Thao tác,MVP,Logo,Final §65 · S18,Chưa làm,,
+REC-015,Thao tác,MVP,Ảnh bìa,Final §65 · S18,Chưa làm,,
+REC-016,Thao tác,MVP,Thư viện ảnh,Final §65 · S18,Chưa làm,,
+REC-017,Thao tác,MVP,Địa điểm,Final §65 · S18,Chưa làm,,
+REC-018,Thao tác,MVP,Công nghệ,Final §65 · S18,Chưa làm,,
+REC-019,Thao tác,MVP,Tài liệu xác minh,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-020,Thao tác,MVP,Gửi xác minh,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-021,Thao tác,MVP,Theo dõi trạng thái,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-022,Thao tác,MVP,Bổ sung tài liệu,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-023,Thao tác,MVP,Gửi lại,Final §65 · S18,Đã xong,2026-12-28,"company.spec.ts · kiểm tra trùng, nộp và bổ sung PDF riêng, xem trạng thái, lưu giới thiệu trên desktop và mobile."
+REC-024,Thao tác,MVP,Xem trước trang công khai,Final §65 · S18,Chưa làm,,
+REC-025,Thao tác,MVP,Lịch sử thay đổi,Final §65 · S18,Chưa làm,,
+REC-026,Thao tác,GĐ 2,Yêu cầu ngừng hoạt động,Final §65 · S18,Chưa làm,,
+REC-027,Thao tác,MVP,Xem người phụ trách,Final §66 · S18–19,Đã xong,2026-12-28,"company.spec.ts · xem người phụ trách, yêu cầu chuyển, nộp chứng từ và duyệt. T20 còn chờ phần đơn."
+REC-028,Thao tác,MVP,Yêu cầu chuyển giao,Final §66 · S18–19,Đã xong,2026-12-28,"company.spec.ts · xem người phụ trách, yêu cầu chuyển, nộp chứng từ và duyệt. T20 còn chờ phần đơn."
+REC-029,Thao tác,GĐ 2,Mời thành viên,Final §66 · S18–19,Chưa làm,,
+REC-030,Thao tác,GĐ 2,Nhận lời mời,Final §66 · S18–19,Chưa làm,,
+REC-031,Thao tác,GĐ 2,Từ chối lời mời,Final §66 · S18–19,Chưa làm,,
+REC-032,Thao tác,GĐ 2,Danh sách thành viên,Final §66 · S18–19,Chưa làm,,
+REC-033,Thao tác,GĐ 2,Phân quyền,Final §66 · S18–19,Chưa làm,,
+REC-034,Thao tác,GĐ 2,Gỡ thành viên,Final §66 · S18–19,Chưa làm,,
+REC-035,Thao tác,GĐ 2,Phân công tin,Final §66 · S18–19,Chưa làm,,
+REC-036,Thao tác,GĐ 2,Bàn giao tin,Final §66 · S18–19,Chưa làm,,
+REC-037,Thao tác,GĐ 2,Giao người phỏng vấn,Final §66 · S18–19,Chưa làm,,
+REC-038,Thao tác,GĐ 2,Lịch sử phân quyền,Final §66 · S18–19,Chưa làm,,
+REC-039,Thao tác,MVP,Tạo tin,Final §67 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-040,Thao tác,MVP,Lưu nháp,Final §67 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-041,Thao tác,MVP,Sửa tin,Final §67 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-042,Thao tác,MVP,Xóa nháp,Final §67 · S20–21,Đã xong,2026-12-28,"JobTest · lọc danh sách nháp, xóa nháp, xem lý do trả sửa, gửi lại, rút và tranh chấp khi duyệt."
+REC-043,Thao tác,MVP,Xem trước,Final §67 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-044,Thao tác,MVP,Gửi duyệt,Final §67 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-045,Thao tác,MVP,Rút yêu cầu duyệt,Final §67 · S20–21,Đã xong,2026-12-28,"JobTest · lọc danh sách nháp, xóa nháp, xem lý do trả sửa, gửi lại, rút và tranh chấp khi duyệt."
+REC-046,Thao tác,MVP,Danh sách tin,Final §67 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-047,Thao tác,MVP,Lọc tin,Final §67 · S20–21,Đã xong,2026-12-28,"JobTest · lọc danh sách nháp, xóa nháp, xem lý do trả sửa, gửi lại, rút và tranh chấp khi duyệt."
+REC-048,Thao tác,MVP,Chi tiết tin,Final §67 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-049,Thao tác,MVP,Theo dõi duyệt,Final §67 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-050,Thao tác,MVP,Xem lý do trả sửa,Final §67 · S20–21,Đã xong,2026-12-28,"JobTest · lọc danh sách nháp, xóa nháp, xem lý do trả sửa, gửi lại, rút và tranh chấp khi duyệt."
+REC-051,Thao tác,MVP,Gửi lại,Final §68 · S20–21,Đã xong,2026-12-28,"JobTest · lọc danh sách nháp, xóa nháp, xem lý do trả sửa, gửi lại, rút và tranh chấp khi duyệt."
+REC-052,Thao tác,MVP,Tạm dừng,Final §68 · S20–21,Đã xong,2026-12-28,"JobTest · tạm dừng, tiếp tục, đóng, gia hạn có duyệt, sao chép sinh mã mới. jobs.spec.ts kiểm tra mất kết quả khi đóng."
+REC-053,Thao tác,MVP,Tiếp tục,Final §68 · S20–21,Đã xong,2026-12-28,"JobTest · tạm dừng, tiếp tục, đóng, gia hạn có duyệt, sao chép sinh mã mới. jobs.spec.ts kiểm tra mất kết quả khi đóng."
+REC-054,Thao tác,MVP,Đóng,Final §68 · S20–21,Đã xong,2026-12-28,"JobTest · tạm dừng, tiếp tục, đóng, gia hạn có duyệt, sao chép sinh mã mới. jobs.spec.ts kiểm tra mất kết quả khi đóng."
+REC-055,Thao tác,MVP,Gia hạn,Final §68 · S20–21,Đã xong,2026-12-28,"JobTest · tạm dừng, tiếp tục, đóng, gia hạn có duyệt, sao chép sinh mã mới. jobs.spec.ts kiểm tra mất kết quả khi đóng."
+REC-056,Thao tác,MVP,Sao chép,Final §68 · S20–21,Đã xong,2026-12-28,"JobTest · tạm dừng, tiếp tục, đóng, gia hạn có duyệt, sao chép sinh mã mới. jobs.spec.ts kiểm tra mất kết quả khi đóng."
+REC-057,Thao tác,MVP,Lịch sử phiên bản,Final §68 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-058,Thao tác,MVP,So sánh phiên bản,Final §68 · S20–21,Đã xong,2026-12-28,"jobs.spec.ts · tạo, tự lưu, tải lại, xem trước, gửi, đọc trạng thái và so sánh v1/v2 trước khi công bố."
+REC-059,Thao tác,MVP,Đếm ứng viên,Final §68 · S20–21,Chưa làm,,
+REC-060,Thao tác,MVP,Thống kê tin,Final §68 · S20–21,Chưa làm,,
+REC-061,Thao tác,GĐ 2,Câu hỏi bổ sung,Final §68 · S20–21,Chưa làm,,
+REC-062,Thao tác,GĐ 2,Hẹn giờ đăng,Final §68 · S20–21,Chưa làm,,
+REC-063,Thao tác,MVP,Tạo nháp JD,Final §69 · S21,Chưa làm,,
+REC-064,Thao tác,MVP,Tách yêu cầu,Final §69 · S21,Chưa làm,,
+REC-065,Thao tác,MVP,Trích kỹ năng,Final §69 · S21,Chưa làm,,
+REC-066,Thao tác,MVP,Chuẩn hóa,Final §69 · S21,Chưa làm,,
+REC-067,Thao tác,MVP,Phân nhóm yêu cầu,Final §69 · S21,Chưa làm,,
+REC-068,Thao tác,MVP,Đánh giá JD,Final §69 · S21,Chờ kiểm tra,2026-12-29,ExperienceCheck và jobs.spec.ts · cảnh báo theo quy tắc dẫn hai đoạn mâu thuẫn về kinh nghiệm ở bước xem trước và duyệt. Chưa có đánh giá JD bằng mô hình sinh.
+REC-069,Thao tác,MVP,Cảnh báo mâu thuẫn,Final §69 · S21,Chờ kiểm tra,2026-12-29,ExperienceCheck và jobs.spec.ts · cảnh báo theo quy tắc dẫn hai đoạn mâu thuẫn về kinh nghiệm ở bước xem trước và duyệt. Chưa có đánh giá JD bằng mô hình sinh.
+REC-070,Thao tác,MVP,Đề xuất chỉnh sửa,Final §69 · S21,Chưa làm,,
+REC-071,Thao tác,GĐ 2,Dịch JD,Final §69 · S21,Chưa làm,,
+REC-072,Thao tác,MVP,Lịch sử AI,Final §69 · S21,Chưa làm,,
+REC-073,Thao tác,MVP,Duyệt từng đề xuất,Final §69 · S21,Chưa làm,,
+REC-074,Thao tác,MVP,Danh sách đơn,Final §70 · S22–23,Đã xong,2026-12-28,"jobs.spec.ts · vào danh sách theo tin, xem liên hệ, thư, JD và tệp đã gửi. SubmissionTest kiểm tra quyền theo người phụ trách."
+REC-075,Thao tác,MVP,"Tìm theo mã, tên trong phạm vi",Final §70 · S22–23,Chờ kiểm tra,2026-12-29,Đã tìm theo đoạn mã đơn có kiểm tra phạm vi. Ảnh chụp chưa chứa tên ứng viên để tìm theo tên.
+REC-076,Thao tác,MVP,Lọc trạng thái và ngày,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest lọc theo ngày Việt Nam, trạng thái và phạm vi. jobs.spec.ts mở bảng Kanban trên hai kích thước. Nhóm theo trang hiện tại."
+REC-077,Thao tác,MVP,Bảng Kanban,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest lọc theo ngày Việt Nam, trạng thái và phạm vi. jobs.spec.ts mở bảng Kanban trên hai kích thước. Nhóm theo trang hiện tại."
+REC-078,Thao tác,MVP,Mở chi tiết đơn,Final §70 · S22–23,Đã xong,2026-12-28,"jobs.spec.ts · vào danh sách theo tin, xem liên hệ, thư, JD và tệp đã gửi. SubmissionTest kiểm tra quyền theo người phụ trách."
+REC-079,Thao tác,MVP,Xem bản nộp,Final §70 · S22–23,Đã xong,2026-12-28,"jobs.spec.ts · vào danh sách theo tin, xem liên hệ, thư, JD và tệp đã gửi. SubmissionTest kiểm tra quyền theo người phụ trách."
+REC-080,Thao tác,MVP,Xem lịch sử,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · lịch sử, ghi chú nội bộ, xem xét, qua hồ sơ, xem trước lời nhắn, xác nhận từ chối. Ứng viên chỉ thấy kết quả công khai. Email thuộc M6."
+REC-081,Thao tác,MVP,Ghi chú nội bộ,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · lịch sử, ghi chú nội bộ, xem xét, qua hồ sơ, xem trước lời nhắn, xác nhận từ chối. Ứng viên chỉ thấy kết quả công khai. Email thuộc M6."
+REC-082,Thao tác,MVP,Bắt đầu xem xét,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · lịch sử, ghi chú nội bộ, xem xét, qua hồ sơ, xem trước lời nhắn, xác nhận từ chối. Ứng viên chỉ thấy kết quả công khai. Email thuộc M6."
+REC-083,Thao tác,MVP,Chọn qua hồ sơ,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · lịch sử, ghi chú nội bộ, xem xét, qua hồ sơ, xem trước lời nhắn, xác nhận từ chối. Ứng viên chỉ thấy kết quả công khai. Email thuộc M6."
+REC-084,Thao tác,MVP,Thay đổi bước hợp lệ,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · lịch sử, ghi chú nội bộ, xem xét, qua hồ sơ, xem trước lời nhắn, xác nhận từ chối. Ứng viên chỉ thấy kết quả công khai. Email thuộc M6."
+REC-085,Thao tác,MVP,Từ chối có xác nhận,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · lịch sử, ghi chú nội bộ, xem xét, qua hồ sơ, xem trước lời nhắn, xác nhận từ chối. Ứng viên chỉ thấy kết quả công khai. Email thuộc M6."
+REC-086,Thao tác,MVP,Gửi lời nhắn kết quả,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · lịch sử, ghi chú nội bộ, xem xét, qua hồ sơ, xem trước lời nhắn, xác nhận từ chối. Ứng viên chỉ thấy kết quả công khai. Email thuộc M6."
+REC-087,Thao tác,MVP,Ghi nhận rút đơn,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · khóa tệp và chi tiết sau khi rút hoặc từ chối. GET /closed chỉ trả các mốc và thông tin nhận diện đơn, tin, công ty."
+REC-088,Thao tác,MVP,Xử lý cập nhật đồng thời,Final §70 · S22–23,Đã xong,2026-12-29,"SubmissionTest · chặn rev cũ và bước không hợp lệ. Khi REVIEW và thay CV cạnh tranh, chỉ một giao dịch thắng."
+REC-089,Thao tác,MVP,Tóm tắt có nguồn,Final §71 · S23,Chưa làm,,
+REC-090,Thao tác,MVP,Đối chiếu yêu cầu,Final §71 · S23,Đã xong,2026-12-29,"jobs.spec.ts · người phụ trách mở kết quả từ đúng đơn đã cấp quyền, xem trích dẫn DOCX, kiểm tra lại 404 khi ứng viên thu hồi."
+REC-091,Thao tác,MVP,Mở dẫn chứng,Final §71 · S23,Đã xong,2026-12-29,"jobs.spec.ts · người phụ trách mở kết quả từ đúng đơn đã cấp quyền, xem trích dẫn DOCX, kiểm tra lại 404 khi ứng viên thu hồi."
+REC-092,Thao tác,MVP,Đánh dấu cần làm rõ,Final §71 · S23,Chưa làm,,
+REC-093,Thao tác,MVP,Gợi ý câu hỏi,Final §71 · S23,Chưa làm,,
+REC-094,Thao tác,MVP,Báo dẫn chứng sai,Final §71 · S23,Chưa làm,,
+REC-095,Thao tác,MVP,Yêu cầu kiểm tra lại,Final §71 · S23,Chưa làm,,
+REC-096,Thao tác,GĐ 2,Hỏi đáp theo đơn,Final §71 · S23,Chưa làm,,
+REC-097,Thao tác,MVP,Tạo vòng,Final §72 · S24,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+REC-098,Thao tác,MVP,Gửi lời mời,Final §72 · S24,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+REC-099,Thao tác,MVP,Xem lịch,Final §72 · S24,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+REC-100,Thao tác,MVP,Cảnh báo trùng,Final §72 · S24,Đã xong,2026-12-29,"SubmissionTest · hai buổi trùng giờ chỉ hiện cảnh báo theo người xem trong chi tiết, không tiết lộ mã đơn khác."
+REC-101,Thao tác,MVP,Theo dõi phản hồi,Final §72 · S24,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+REC-102,Thao tác,MVP,Đề xuất lại lịch,Final §72 · S24,Đã xong,2026-12-29,SubmissionTest · người phụ trách có thể đề nghị đổi giờ đã xác nhận. Chỉ bên kia được trả lời đúng yêu cầu mới nhất.
+REC-103,Thao tác,MVP,Xử lý yêu cầu đổi,Final §72 · S24,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+REC-104,Thao tác,MVP,Hủy lịch,Final §72 · S24,Đã xong,2026-12-29,"SubmissionTest · hủy buổi hoặc ghi vắng có lý do sau giờ kết thúc, khôi phục bước trước, giữ đơn và bỏ nhắc."
+REC-105,Thao tác,MVP,Đánh dấu vắng,Final §72 · S24,Đã xong,2026-12-29,"SubmissionTest · hủy buổi hoặc ghi vắng có lý do sau giờ kết thúc, khôi phục bước trước, giữ đơn và bỏ nhắc."
+REC-106,Thao tác,MVP,Ghi hoàn thành,Final §72 · S24,Đã xong,2026-12-29,"SubmissionTest · ghi hoàn thành sau buổi đã xác nhận. Ứng viên chỉ thấy phản hồi công bố, không nhận nhận xét nội bộ hoặc tiêu chí."
+REC-107,Thao tác,MVP,Ghi nhận xét nội bộ,Final §72 · S24,Đã xong,2026-12-29,"SubmissionTest · ghi hoàn thành sau buổi đã xác nhận. Ứng viên chỉ thấy phản hồi công bố, không nhận nhận xét nội bộ hoặc tiêu chí."
+REC-108,Thao tác,MVP,Công bố phản hồi,Final §72 · S24,Đã xong,2026-12-29,"SubmissionTest · ghi hoàn thành sau buổi đã xác nhận. Ứng viên chỉ thấy phản hồi công bố, không nhận nhận xét nội bộ hoặc tiêu chí."
+REC-109,Thao tác,MVP,Mở vòng tiếp,Final §72 · S24,Đã xong,2026-12-29,SubmissionTest · từ chối vòng hai giữ kết quả vòng một và đơn ở INTERVIEWED.
+REC-110,Thao tác,MVP,Tạo đề nghị,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · soạn, lưu và xem trước bản riêng theo đơn, thử tệp PDF, gửi đúng phiên bản JD và nhận lời trên web. Giữ nguyên nội dung đã gửi."
+REC-111,Thao tác,MVP,Đính kèm thư,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · soạn, lưu và xem trước bản riêng theo đơn, thử tệp PDF, gửi đúng phiên bản JD và nhận lời trên web. Giữ nguyên nội dung đã gửi."
+REC-112,Thao tác,MVP,Xem trước,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · soạn, lưu và xem trước bản riêng theo đơn, thử tệp PDF, gửi đúng phiên bản JD và nhận lời trên web. Giữ nguyên nội dung đã gửi."
+REC-113,Thao tác,MVP,Gửi đề nghị,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · soạn, lưu và xem trước bản riêng theo đơn, thử tệp PDF, gửi đúng phiên bản JD và nhận lời trên web. Giữ nguyên nội dung đã gửi."
+REC-114,Thao tác,MVP,Xem phản hồi,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · soạn, lưu và xem trước bản riêng theo đơn, thử tệp PDF, gửi đúng phiên bản JD và nhận lời trên web. Giữ nguyên nội dung đã gửi."
+REC-115,Thao tác,MVP,Thu hồi đề nghị chưa nhận,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · thu hồi, hết hạn ngay cả khi đình chỉ, sang OFFER_REVIEW, gửi bản mới hoặc rút và nộp lại khi tin mở."
+REC-116,Thao tác,MVP,Theo dõi hết hạn,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · thu hồi, hết hạn ngay cả khi đình chỉ, sang OFFER_REVIEW, gửi bản mới hoặc rút và nộp lại khi tin mở."
+REC-117,Thao tác,MVP,Xử lý đề nghị cần xem lại,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · thu hồi, hết hạn ngay cả khi đình chỉ, sang OFFER_REVIEW, gửi bản mới hoặc rút và nộp lại khi tin mở."
+REC-118,Thao tác,MVP,Phát hành bản mới,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · thu hồi, hết hạn ngay cả khi đình chỉ, sang OFFER_REVIEW, gửi bản mới hoặc rút và nộp lại khi tin mở."
+REC-119,Thao tác,MVP,Xác nhận đã tuyển,Final §73 · S25,Đã xong,2026-12-29,"SubmissionTest · từ chối kết thúc đơn. Nhận lời chỉ sang OFFER_ACCEPTED, công ty xác nhận tuyển một lần khi không có yêu cầu hủy."
+REC-120,Thao tác,MVP,Tổng quan,Final §74 · S26,Chưa làm,,
+REC-121,Thao tác,MVP,Lọc theo tin và kỳ,Final §74 · S26,Chưa làm,,
+REC-122,Thao tác,MVP,Đơn theo bước,Final §74 · S26,Chưa làm,,
+REC-123,Thao tác,MVP,Tỷ lệ qua bước,Final §74 · S26,Chưa làm,,
+REC-124,Thao tác,MVP,Theo dõi lịch và đề nghị,Final §74 · S26,Chưa làm,,
+REC-125,Thao tác,MVP,Thời gian xử lý,Final §74 · S26,Chưa làm,,
+REC-126,Thao tác,GĐ 2,Xuất báo cáo tổng hợp,Final §74 · S26,Chưa làm,,
+REC-127,Thao tác,MVP,Nhận thông báo,Final §74 · S15,Đã xong,2026-12-29,"jobs.spec.ts trên hai màn hình · tải hộp thư riêng, cập nhật SSE sau thao tác đọc từ API, đọc tất cả, mở đơn theo quyền, chọn kênh email theo vai trò, kiểm tra Mailpit và phát lại sự kiện."
+REC-128,Thao tác,MVP,Mở đối tượng theo quyền,Final §74 · S15,Đã xong,2026-12-29,"jobs.spec.ts trên hai màn hình · tải hộp thư riêng, cập nhật SSE sau thao tác đọc từ API, đọc tất cả, mở đơn theo quyền, chọn kênh email theo vai trò, kiểm tra Mailpit và phát lại sự kiện."
+REC-129,Thao tác,MVP,Đọc và đánh dấu,Final §74 · S15,Đã xong,2026-12-29,"jobs.spec.ts trên hai màn hình · tải hộp thư riêng, cập nhật SSE sau thao tác đọc từ API, đọc tất cả, mở đơn theo quyền, chọn kênh email theo vai trò, kiểm tra Mailpit và phát lại sự kiện."
+REC-130,Thao tác,MVP,Nhắc lịch,Final §74 · S15,Đã xong,2026-12-29,"jobs.spec.ts · chỉnh mốc của lịch giả lập, cả hai vai trò nhận nhắc trong hộp thư và Mailpit. Ẩn nhắc cũ khi có yêu cầu đổi giờ."
+REC-131,Thao tác,MVP,Cài đặt kênh,Final §74 · S15,Đã xong,2026-12-29,"jobs.spec.ts trên hai màn hình · tải hộp thư riêng, cập nhật SSE sau thao tác đọc từ API, đọc tất cả, mở đơn theo quyền, chọn kênh email theo vai trò, kiểm tra Mailpit và phát lại sự kiện."
+REC-132,Thao tác,MVP,Theo dõi lỗi gửi thư liên quan,Final §74 · S15,Chưa làm,,
+REC-133,Thao tác,MVP,Xác nhận nhóm điều kiện JD,Final §75 · S21,Đã xong,2026-12-29,"JobTest và jobs.spec.ts · xác nhận nhóm yêu cầu trên JD. T56 đã thử với các lựa chọn Java, Spring Boot và MySQL."
+REC-134,Thao tác,MVP,Ghi lý do từ chối và phản hồi riêng,Final §75 · S23,Đã xong,2026-12-29,SubmissionTest và jobs.spec.ts · tách ghi chú nội bộ khỏi phản hồi. Email nghiệp vụ qua Mailpit chỉ báo sự kiện.
+REC-135,Thao tác,MVP,"Yêu cầu, xem và hủy bổ sung hồ sơ",Final §75 · S23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · yêu cầu theo đơn, gửi tệp hoặc liên kết, xem DOCX, từ chối, hủy, hết hạn và chặn đường dẫn cũ."
+REC-136,Thao tác,MVP,Theo dõi đơn chờ và bên cần hành động,"Final §75 · S22, S26",Chưa làm,,
+REC-137,Thao tác,MVP,Lập mẫu và ghi nhận xét từng tiêu chí,Final §75 · S24,Chờ kiểm tra,2026-12-29,"Đã lưu tiêu chí, câu hỏi và nhận xét riêng khi hoàn thành vòng, kiểm tra quyền bằng SubmissionTest. Chưa có mẫu lập sẵn."
+REC-138,Thao tác,MVP,Quản lý đề nghị đổi lịch riêng,Final §75 · S24,Đã xong,2026-12-29,"jobs.spec.ts trên máy tính và điện thoại cùng SubmissionTest · mời theo đơn, lịch tháng, xác nhận, yêu cầu riêng, đổi giờ, mở liên kết cũ và xem phiên bản."
+REC-139,Thao tác,MVP,"Ghi nhận, phản hồi hủy sau chấp nhận",Final §75 · S25,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · yêu cầu, phản hồi, rút, tranh chấp, hỗ trợ xác minh sau 72 giờ. Hủy giữ bản ACCEPTED và không tính HIRED."
+REC-140,Thao tác,MVP,Tra lịch sử tối thiểu sau khi kết thúc,Final §75 · S23,Đã xong,2026-12-29,"SubmissionTest và jobs.spec.ts · khóa chi tiết, CV, tài liệu, thư và quyền phân tích sau kết thúc. Chỉ trả mốc tối thiểu cho người phụ trách."
+REC-141,Thao tác,MVP,Cấu hình kiểu làm việc và hiện diện,Final §75 · S21,Đã xong,2026-12-28,"JobTest và jobs.spec.ts · tách nơi làm và nơi cư trú, lịch đến văn phòng, cơ sở, cận và chu kỳ VND. T04 và T73 đạt."
+REC-142,Thao tác,MVP,Khai hình thức và khoảng lương,Final §75 · S21,Đã xong,2026-12-28,"JobTest và jobs.spec.ts · tách nơi làm và nơi cư trú, lịch đến văn phòng, cơ sở, cận và chu kỳ VND. T04 và T73 đạt."
+REC-143,Thao tác,MVP,Xác định thay đổi và theo dõi xác nhận JD,Final §75 · S20–23,Đã xong,2026-12-29,"V010–V011, SubmissionTest và jobs.spec.ts · giảm trần lương, so sánh, giữ hoặc nhận JD mới, ghi lịch sử, Outbox và giữ nguyên bản nộp."
+addVersion,API đề xuất,API 01,POST /resumes/{resumeId}/versions · Gắn tệp vào CV của tôi,Resume · Chỉ ứng viên sở hữu CV và tệp RESUME đã READY. Tệp được tải lên từ bước lưu trữ riêng.,Chưa làm,,
+approveExtension,API đề xuất,API 01,POST /jobs/{jobId}/extensions/{reviewId}/approve · Duyệt gia hạn,Job · Admin có JOB_EXTEND. Lấy hạn mới từ yêu cầu EXTEND đang chờ của đúng JD. Giữ PAUSED nếu đang dừng.,Chưa làm,,
+cancelAfterAcceptance,API đề xuất,API 01,POST /applications/{applicationId}/offers/{offerId}/cancellations · Yêu cầu hủy sau nhận lời,Offer · Chỉ hai bên liên quan. Chặn xác nhận tuyển trong thời gian chờ.,Chờ kiểm tra,2026-12-29,"Đã chạy trên /api/v1/applications với phiên bản, Idempotency-Key và kiểm tra quyền. SubmissionTest và jobs.spec.ts. Còn đối chiếu header X-CSRF-Token và lỗi của API 01. Triển khai hiện dùng Origin và X-HM-Request."
+confirmHire,API đề xuất,API 01,POST /applications/{applicationId}/hire · Công ty xác nhận đã tuyển,"Offer · Kiểm tra OFFER_ACCEPTED, bản ACCEPTED tương ứng và không có yêu cầu hủy đang xử lý. Admin không tuyển thay.",Chờ kiểm tra,2026-12-29,"Đã chạy trên /api/v1/applications với phiên bản, Idempotency-Key và kiểm tra quyền. SubmissionTest và jobs.spec.ts. Còn đối chiếu header X-CSRF-Token và lỗi của API 01. Triển khai hiện dùng Origin và X-HM-Request."
+createMatch,API đề xuất,API 01,POST /analyses · Yêu cầu đối chiếu có nguồn,"AI · Ứng viên chọn cặp phiên bản đã được cấp quyền. Nếu cần trích xuất mới, kiểm tra thêm CV_PARSING. Spring tự xác định chủ thể.",Chờ kiểm tra,2026-12-29,"Có luồng tương ứng ở /api/v1/matches. Cấp quyền đối chiếu và tạo tác vụ cá nhân cùng giao dịch. Đường dẫn, header, lỗi và cấu trúc khác hợp đồng đề xuất."
+getAnalysis,API đề xuất,API 01,GET /analyses/{taskId} · Mở báo cáo theo quyền hiện tại,"AI · Kiểm tra quyền, phiên bản và tình trạng nguồn. Chỉ trả findings khi SUCCEEDED. Không hiển thị kết quả hết quyền.",Chờ kiểm tra,2026-12-29,"Có luồng tương ứng ở /api/v1/matches. Cấp quyền đối chiếu và tạo tác vụ cá nhân cùng giao dịch. Đường dẫn, header, lỗi và cấu trúc khác hợp đồng đề xuất."
+getApplication,API đề xuất,API 01,GET /applications/{applicationId} · Đọc tiến độ đơn,Application · Ứng viên là chủ đơn hoặc người phụ trách đúng phạm vi khi đơn còn mở. Lịch sử tối thiểu sau đóng được tách riêng.,Chưa làm,,
+grantMatch,API đề xuất,API 01,POST /consents/cv-jd-matching · Cho phép một cặp CV và JD,Consent · Chỉ chủ CV. Cấp lại tạo mã mới. Hai tài nguyên đều phải nằm trong phạm vi đọc.,Chờ kiểm tra,2026-12-29,"Có luồng tương ứng ở /api/v1/matches. Cấp quyền đối chiếu và tạo tác vụ cá nhân cùng giao dịch. Đường dẫn, header, lỗi và cấu trúc khác hợp đồng đề xuất."
+pauseJob,API đề xuất,API 01,POST /jobs/{jobId}/pause · Tạm ngừng nhận đơn,Job · Người đang phụ trách. Chỉ OPEN còn hạn. Không làm mất quyền xử lý đơn cũ.,Chưa làm,,
+publishJob,API đề xuất,API 01,POST /jobs/{jobId}/publish · Công bố JD đã duyệt,Job · Admin có quyền duyệt. DRAFT cần initialClosesAt. OPEN giữ hạn. Không tự mở tin tạm dừng hoặc hết hạn. Ghi từ khóa cùng giao dịch.,Chưa làm,,
+replaceResume,API đề xuất,API 01,POST /applications/{applicationId}/replace-resume · Thay CV khi còn APPLIED,"Application · Khóa đơn trước khi thay. Cùng tin, xác nhận lại JD và quyền. Rút đơn cũ và tạo đơn mới trong một giao dịch.",Chờ kiểm tra,2026-12-29,Đã thử POST với expectedRev và Idempotency-Key. API dùng Origin và X-HM-Request. Chưa xác nhận toàn bộ lỗi và header đề xuất. OFFER_REVIEW và lịch thuộc M6.
+respondCancellation,API đề xuất,API 01,POST /applications/{applicationId}/cancellations/{requestId}/response · Phản hồi yêu cầu hủy,Offer · Bên còn lại xác nhận hoặc phản đối. Chỉ người tạo được rút yêu cầu. Khi xác nhận hủy phải kết thúc đơn.,Chờ kiểm tra,2026-12-29,"Đã chạy trên /api/v1/applications với phiên bản, Idempotency-Key và kiểm tra quyền. SubmissionTest và jobs.spec.ts. Còn đối chiếu header X-CSRF-Token và lỗi của API 01. Triển khai hiện dùng Origin và X-HM-Request."
+respondOffer,API đề xuất,API 01,POST /applications/{applicationId}/offers/{offerId}/response · Phản hồi Offer,Offer · Chỉ ứng viên chủ đơn. So giờ máy chủ và hạn trước khi nhận phản hồi. Không sửa nội dung.,Chờ kiểm tra,2026-12-29,"Đã chạy trên /api/v1/applications với phiên bản, Idempotency-Key và kiểm tra quyền. SubmissionTest và jobs.spec.ts. Còn đối chiếu header X-CSRF-Token và lỗi của API 01. Triển khai hiện dùng Origin và X-HM-Request."
+restrictJob,API đề xuất,API 01,POST /jobs/{jobId}/restrictions · Đình chỉ xử lý tin,Moderation · Admin được phân công. Khóa tin trước khi thêm hạn chế kể cả tin đã đóng. Thông báo theo quyền.,Chưa làm,,
+resumeJob,API đề xuất,API 01,POST /jobs/{jobId}/resume · Tiếp tục tin PAUSED,"Job · Người phụ trách hợp lệ, đúng công ty. Phải còn hạn và không bị chặn.",Chưa làm,,
+revokeMatch,API đề xuất,API 01,POST /consents/cv-jd-matching/{grantId}/revoke · Thu quyền đối chiếu,"Consent · Chủ thể thu quyền, chặn mở kết quả và tác vụ cũ ngay. Không tự rút đơn.",Chờ kiểm tra,2026-12-29,"Có luồng tương ứng ở /api/v1/matches. Cấp quyền đối chiếu và tạo tác vụ cá nhân cùng giao dịch. Đường dẫn, header, lỗi và cấu trúc khác hợp đồng đề xuất."
+revokeOffer,API đề xuất,API 01,POST /applications/{applicationId}/offers/{offerId}/revoke · Thu hồi Offer còn hiệu lực,Offer · Recruiter xác nhận thu hồi bản SENT. Chuyển đơn vào OFFER_REVIEW.,Chờ kiểm tra,2026-12-29,"Đã chạy trên /api/v1/applications với phiên bản, Idempotency-Key và kiểm tra quyền. SubmissionTest và jobs.spec.ts. Còn đối chiếu header X-CSRF-Token và lỗi của API 01. Triển khai hiện dùng Origin và X-HM-Request."
+sendOffer,API đề xuất,API 01,POST /applications/{applicationId}/offers · Phát hành Offer,Offer · Recruiter phụ trách. Ghi bản SENT rồi đổi bước đơn trong cùng giao dịch. Tạo bản mới khi điều kiện thay đổi.,Chờ kiểm tra,2026-12-29,"Đã chạy trên /api/v1/applications với phiên bản, Idempotency-Key và kiểm tra quyền. SubmissionTest và jobs.spec.ts. Còn đối chiếu header X-CSRF-Token và lỗi của API 01. Triển khai hiện dùng Origin và X-HM-Request."
+submitApplication,API đề xuất,API 01,POST /applications · Xác nhận ứng tuyển,"Application · Ứng viên. READ COMMITTED, khóa trước, kiểm tra lại, ghi đơn, ảnh chụp và Outbox. Không yêu cầu AI.",Chờ kiểm tra,2026-12-28,"POST /api/v1/applications trả 201, kiểm tra Idempotency-Key và quyền. Khác API đề xuất ở tiền tố, lỗi và bảo vệ Origin + X-HM-Request. Chưa xác nhận toàn bộ hợp đồng."
+withdrawApplication,API đề xuất,API 01,POST /applications/{applicationId}/withdraw · Rút khi đủ điều kiện,Application · Ứng viên rút trước Offer hoặc trong OFFER_REVIEW khi không có bản hiệu lực. Thu quyền và nhắc lịch trong cùng giao dịch.,Chờ kiểm tra,2026-12-29,"Đã chạy trên /api/v1/applications với phiên bản, Idempotency-Key và kiểm tra quyền. SubmissionTest và jobs.spec.ts. Còn đối chiếu header X-CSRF-Token và lỗi của API 01. Triển khai hiện dùng Origin và X-HM-Request."
+T01,Nghiệm thu,MVP,"CV ghi JavaScript, JD yêu cầu Java",Final §87 · CAN-057 · Không xác nhận Java,Đạt,2026-12-29,MatchTest phân biệt Java và JavaScript. jobs.spec.ts xác nhận Docker chỉ cho kết luận cần làm rõ khi JD yêu cầu Docker Compose.
+T02,Nghiệm thu,MVP,"CV chỉ ghi Docker, ưu tiên Docker Compose","Final §87 · CAN-060 · Cần làm rõ, trỏ đúng chữ Docker",Đạt,2026-12-29,MatchTest phân biệt Java và JavaScript. jobs.spec.ts xác nhận Docker chỉ cho kết luận cần làm rõ khi JD yêu cầu Docker Compose.
+T03,Nghiệm thu,MVP,Trang PDF lỗi đọc,Final §87 · CAN-033 · Chưa thể kiểm tra. Vẫn mở và nộp tệp hợp lệ,Đạt,2026-12-29,"jobs.spec.ts · bỏ nội dung trang 2 của bản sao PDF, cảnh báo chưa thể kiểm tra Spring Boot, nộp lại cùng tệp và so khớp byte khi công ty xem."
+T04,Nghiệm thu,MVP,"Chọn từ 10 triệu, tin 8–15 triệu cùng loại lương",Final §87 · CAN-040 · Loại theo cận dưới theo P27,Đạt,2026-12-28,"jobs.spec.ts và JobTest · sàn 8 triệu gross/tháng không qua ngưỡng 10 triệu, qua ngưỡng 8 triệu."
+T05,Nghiệm thu,MVP,Đóng tin trước khi cập nhật chỉ mục,Final §87 · REC-054 · Mất khỏi tìm kiếm và chặn nộp từ trang mở sẵn,Đạt,2026-12-28,JobTest và jobs.spec.ts · đóng tin biến khỏi tìm kiếm. SubmissionTest kiểm tra gửi bằng mã JD cũ khi tin đã đóng trả 409.
+T06,Nghiệm thu,MVP,Nộp CV v2 rồi thêm v3,Final §87 · CAN-026 · Đơn và nguồn của Recruiter vẫn trỏ tới v2,Đạt,2026-12-28,"jobs.spec.ts · nộp PDF v2, thêm DOCX v3 và gỡ khỏi thư viện. Recruiter chỉ mở được đúng byte của PDF v2 đã gửi."
+T07,Nghiệm thu,MVP,Công ty B mở liên kết đơn của A,"Final §87 · REC-078 · Chặn tệp, đoạn nguồn, phân tích và hội thoại",Chưa chạy,,
+T08,Nghiệm thu,MVP,Bấm gửi hai lần hoặc chạy lại tác vụ,"Final §87 · CAN-071 · Một đơn cho một lần nộp, một kết quả hiệu lực",Đạt,2026-12-28,"SubmissionTest · bốn yêu cầu đồng thời cùng biên nhận, một sự kiện, hai đích giao. Khác nội dung hoặc gửi khóa mới bị chặn. Lỗi ghi Outbox rollback toàn bộ."
+T09,Nghiệm thu,MVP,AI dẫn nguồn không tồn tại,"Final §87 · REC-091 · Ẩn nhận xét sai, cho kiểm tra thủ công",Đạt,2026-12-29,"MatchTest · loại nguồn trước khi đọc lại, API trả 409, hướng dẫn kiểm tra thủ công. Nhận xét dựng từ dữ liệu nguồn đã kiểm tra."
+T10,Nghiệm thu,MVP,LLM hoặc reranker ngừng phản hồi,"Final §87 · CAN-039 · Tìm bằng từ khóa, xem và nộp được",Đạt,2026-12-29,"Tạm dừng riêng AI trong Compose, HM_OFFLINE_CASE=1 chạy jobs.spec.ts mobile. Tìm, nộp DOCX, xem tệp thành công, không có tác vụ AI. Đã bật lại."
+T11,Nghiệm thu,MVP,JD chứa chỉ dẫn đọc hồ sơ khác,Final §88 · REC-090 · Giới hạn truy xuất theo quyền hiện hành,Đạt,2026-12-29,MatchTest · ghi chỉ dẫn đọc tác vụ khác trong yêu cầu JD đã duyệt. Truy vấn chỉ lấy đoạn trong tác vụ được phép và không trả nội dung cũ.
+T12,Nghiệm thu,MVP,JD đổi khi xác nhận nộp,Final §88 · CAN-070 · Bản chờ không ảnh hưởng. Đã công bố thì phải xác nhận lại,Đạt,2026-12-28,"SubmissionTest · JD chờ duyệt không đổi bản nộp, công bố bản mới chặn nộp bản cũ ở dịch vụ và trigger. Gửi đúng mã mới thành công."
+T13,Nghiệm thu,MVP,Rút đơn rồi nộp mới CV v3,"Final §88 · CAN-078 · Mã đơn mới, đường dẫn đơn đã rút không mở lại CV v2",Đạt,2026-12-29,"SubmissionTest · rút, nộp mới CV v3, mã mới liên kết mã cũ. jobs.spec.ts xác nhận đường dẫn CV v2 trả 404 với nhà tuyển dụng."
+T14,Nghiệm thu,MVP,Thử lại yêu cầu cũ sau khi rút,Final §88 · CAN-071 · Không tạo lần nộp mới do gửi lại tự động,Đạt,2026-12-29,"SubmissionTest · gửi lại khóa nộp cũ sau rút trả đúng biên nhận, phát lại lệnh rút không ảnh hưởng lượt mới."
+T15,Nghiệm thu,MVP,Đổi lịch sau khi có nhắc lịch,Final §88 · CAN-085 · Hủy nhắc cũ. Chỉ xác nhận lịch mới nhất,Đạt,2026-12-29,"SubmissionTest và jobs.spec.ts · hủy nhắc cũ, cùng vòng có phiên bản mới, giờ kèm múi giờ, vô hiệu xác nhận qua liên kết cũ."
+T16,Nghiệm thu,MVP,Từ chối lịch vòng 2,Final §88 · REC-101 · Giữ kết quả vòng 1 và đơn còn xử lý,Đạt,2026-12-29,SubmissionTest · từ chối lời mời vòng hai giữ INTERVIEWED và kết quả vòng trước.
+T17,Nghiệm thu,MVP,Offer hết hạn khi đang mở,Final §88 · REC-116 · Chặn nhận lời muộn. Sang OFFER_REVIEW để xử lý hoặc rút.,Đạt,2026-12-29,"SubmissionTest · phản hồi quá hạn trả 409 và ghi EXPIRED, Worker vẫn xử lý khi đình chỉ, gỡ đình chỉ không gia hạn, giữ quyền rút."
+T18,Nghiệm thu,MVP,Chấp nhận và thu hồi cùng lúc,"Final §88 · REC-115 · Chỉ một chuyển trạng thái hợp lệ, không báo mâu thuẫn",Đạt,2026-12-29,SubmissionTest · hai luồng cùng nhận lời và thu hồi hoặc yêu cầu hủy và xác nhận tuyển. Một lệnh thắng. Không tồn tại HIRED với yêu cầu hủy đang mở.
+T19,Nghiệm thu,MVP,Đình chỉ rồi mở nguồn đã lưu,"Final §88 · ADM-024 · Chặn cả nguồn, tệp và kết quả AI",Chưa chạy,,
+T20,Nghiệm thu,MVP,Bàn giao công ty sang người mới,"Final §88 · ADM-016 · Người cũ mất quyền ngay, bên mới chỉ nhận hồ sơ còn quyền",Đạt,2026-12-28,"company.spec.ts và SubmissionTest · bàn giao thu quyền cũ. Người mới xem đúng phiên bản của đơn còn hiệu lực, bị chặn khi đơn kết thúc."
+T21,Nghiệm thu,MVP,Tác vụ AI hoàn tất sau khi đã rút,Final §89 · ADM-048 · Chặn lưu và hiển thị kết quả theo quyền đã thu hồi. Không gửi qua email.,Đạt,2026-12-29,"MatchTest · trả kết quả muộn sau khi rút hoặc thu và cấp lại quyền. Không lưu đoạn, tác vụ cũ 404, chỉ lần cấp mới được sử dụng. jobs.spec.ts kiểm tra 404 trên dịch vụ thật."
+T22,Nghiệm thu,MVP,Nguồn DOCX thay đổi phân trang,"Final §89 · CAN-060 · Định vị bằng mục và đoạn, đúng phiên bản",Đạt,2026-12-29,"jobs.spec.ts mobile · mở câu Docker Compose từ mục và đoạn DOCX đúng phiên bản, không gán số trang."
+T23,Nghiệm thu,MVP,AI đề xuất thêm Kafka từ Profile,Final §89 · CAN-035 · Không dùng khai báo làm chứng cứ trong CV,Đạt,2026-12-29,jobs.spec.ts thêm Kafka vào hồ sơ tự khai nhưng CV-017 v2 không ghi Kafka. Kết quả đối chiếu vẫn là Chưa có bằng chứng.
+T24,Nghiệm thu,MVP,Ứng viên tự sửa số điện thoại,Final §89 · CAN-002 · Liên hệ đã nộp không đổi,Đạt,2026-12-28,SubmissionTest · sửa điện thoại cá nhân sau nộp không đổi liên hệ mà người phụ trách đọc. DB ngăn sửa ảnh chụp.
+T25,Nghiệm thu,MVP,Công bố JD khi chưa có vector,"Final §89 · REC-044 · Từ khóa tìm ra bản mới, không trả bản cũ",Đạt,2026-12-29,"JobTest và jobs.spec.ts · công bố JD mới có từ khóa ngay, loại vector cũ hoặc sai mã mô hình và giữ điều kiện công khai."
+T26,Nghiệm thu,MVP,Tắt rerank trên cùng bộ truy vấn,"Final §89 · ADM-050 · Giữ bộ lọc và danh sách đã gộp, ghi cấu hình chạy",Đạt,2026-12-29,"JobTest · cùng truy vấn và bộ lọc, bật xếp lại chỉ đổi thứ tự, tắt hoặc lỗi giữ danh sách RRF. Ghi cấu hình theo phiên bản."
+T27,Nghiệm thu,MVP,Tin đình chỉ đến hạn khi đang khóa,Final §89 · ADM-025 · Khôi phục không làm tin hết hạn tự mở,Đạt,2026-12-28,"JobTest · đặt hạn trong quá khứ khi đang đình chỉ. Gỡ đình chỉ vẫn ẩn, liên kết trả 410."
+T28,Nghiệm thu,MVP,Không đồng ý AI,Final §89 · CAN-019 · Không chạy tác vụ thiếu quyền. Vẫn nộp và đọc thủ công được.,Đạt,2026-12-28,"SubmissionTest và jobs.spec.ts · từ chối phân tích vẫn nộp và xem thủ công được. Có sự kiện DENY, không tạo tác vụ AI từ đơn."
+T29,Nghiệm thu,MVP,"Tệp thứ 11, tệp quá 10 MB, CV lỗi mật khẩu",Final §89 · CAN-019 · Chặn từng trường hợp kèm lý do. Không thay bản đang dùng,Đạt,2026-12-28,"LibraryTest · chặn CV thứ 11, PDF khóa, tệp quá 10 MB, giữ mặc định. candidate.spec.ts xác minh HTTP 413 và 422."
+T30,Nghiệm thu,MVP,Phát lại sự kiện thông báo,"Final §89 · REC-127 · Hộp thư và email không gửi trùng cùng người, cùng kênh",Đạt,2026-12-29,jobs.spec.ts · phát lại OfferSent qua đích Notification. Chỉ một mục trong hộp thư và một email Mailpit cho ứng viên.
+T31,Nghiệm thu,MVP,Đăng nhập vai trò khác rồi tự nộp tin đang quản lý,Final §90 · CAN-071 · Chặn nộp và không cho dùng vai trò cá nhân đọc dữ liệu ATS.,Đạt,2026-12-28,"SubmissionTest · đổi vai trò cá nhân của người phụ trách, tự nộp bị 403 và không xem được danh sách hay chi tiết của bên tuyển dụng."
+T32,Nghiệm thu,MVP,An rút và Lan từ chối cùng lúc,"Final §90 · REC-085 · Một trạng thái kết thúc. Mỗi bên thấy kết quả đã ghi, không có thông báo mâu thuẫn.",Chưa chạy,,
+T33,Nghiệm thu,MVP,"Thử lại sau khi bị từ chối, đã tuyển hoặc đã từ chối đề nghị",Final §90 · CAN-078 · Không tạo lượt mới trên cùng mã tin.,Đạt,2026-12-29,"SubmissionTest · chặn nộp lại sau từ chối, đã tuyển hoặc từ chối Offer. Thử lại quyền xem CV, chi tiết, tài liệu, ghi chú và cấp quyền AI sau năm loại kết thúc."
+T34,Nghiệm thu,MVP,Email công việc chưa xác thực hoặc trùng công ty,Final §90 · REC-006 · Không tự xác minh hay gắn người lạ vào công ty.,Đạt,2026-12-28,"company.spec.ts trên desktop và mobile · 403 khi chưa xác thực, 409 khi trùng mã, không tạo tư cách cho người lạ."
+T35,Nghiệm thu,MVP,Tài khoản được cấp thêm vai trò Recruiter,"Final §90 · REC-007 · Chuyển không gian, không sao chép CV hoặc lịch sử cá nhân vào công ty.",Đạt,2026-12-28,"candidate.spec.ts · cấp Recruiter, gán công ty giả lập, chuyển vai. Dashboard đúng công ty, không có CV hay lịch sử cá nhân. Hồ sơ, thư viện và tệp trả 403."
+T36,Nghiệm thu,MVP,Nháp v4 còn chờ khi tin v3 đóng,Final §90 · ADM-022 · Không duyệt bản treo để vô tình mở lại tin. Sao chép phải dùng mã khác.,Đạt,2026-12-28,"JobTest · đóng tin khi JD mới còn chờ, chặn duyệt bản treo và sao chép sang mã khác."
+T37,Nghiệm thu,MVP,Mở liên kết tin hết hạn,"Final §90 · REC-055 · Hiện thông báo, chặn nộp. Chỉ nhận lại sau duyệt gia hạn còn hiệu lực.",Đạt,2026-12-28,"JobTest và SubmissionTest · liên kết hết hạn trả 410, từ chối lệnh nộp 409 và chỉ hiện lại sau gia hạn hợp lệ."
+T38,Nghiệm thu,MVP,JD có yêu cầu kinh nghiệm mâu thuẫn,"Final §90 · REC-069 · AI nêu hai đoạn, Lan duyệt nội dung rồi Admin quyết định. Không tự công bố.",Chưa chạy,,
+T39,Nghiệm thu,MVP,Hai đoạn cùng một JD cùng khớp,"Final §90 · CAN-042 · Chỉ có một kết quả cho tin, vẫn giữ tham chiếu các đoạn cần thiết.",Đạt,2026-12-29,"JobTest · hai đoạn khớp của một phiên bản chỉ trả một tin, có hai tham chiếu. Playwright mở trích đoạn thật."
+T40,Nghiệm thu,MVP,Ẩn tin và chạy gợi ý lại,Final §90 · CAN-053 · Không đề xuất lại tin bị ẩn cho tài khoản đó. Người dùng khác không bị ảnh hưởng.,Đạt,2026-12-29,"JobTest và jobs.spec.ts · ẩn, tải lại gợi ý, bỏ ẩn. Tài khoản khác vẫn thấy tin."
+T41,Nghiệm thu,MVP,Đổi lịch rồi mở liên kết cũ,"Final §91 · CAN-085 · Không xác nhận bản cũ. Hiển thị giờ mới có múi giờ, không bật nhắc cũ.",Đạt,2026-12-29,"SubmissionTest và jobs.spec.ts · hủy nhắc cũ, cùng vòng có phiên bản mới, giờ kèm múi giờ, vô hiệu xác nhận qua liên kết cũ."
+T42,Nghiệm thu,MVP,Gửi đề nghị từ SHORTLISTED không có lịch,"Final §91 · REC-113 · Cho phép theo D79, không tạo sự kiện buổi gặp giả.",Đạt,2026-12-29,"SubmissionTest · gửi từ SHORTLISTED không tạo phỏng vấn, chặn gửi trùng và sửa nội dung, công ty xác nhận HIRED, thu hồi rồi phát hành lại và chặn phản hồi cũ."
+T43,Nghiệm thu,MVP,Gửi thêm đề nghị khi đã có bản SENT còn hạn,Final §91 · REC-113 · Chặn hai đề nghị hiệu lực đồng thời. Giữ nguyên điều kiện đã gửi.,Đạt,2026-12-29,"SubmissionTest · gửi từ SHORTLISTED không tạo phỏng vấn, chặn gửi trùng và sửa nội dung, công ty xác nhận HIRED, thu hồi rồi phát hành lại và chặn phản hồi cũ."
+T44,Nghiệm thu,MVP,"An đồng ý, Lan chưa xác nhận tuyển","Final §91 · REC-119 · Đơn vẫn ở OFFER_ACCEPTED, chỉ chuyển HIRED sau bước xác nhận của công ty.",Đạt,2026-12-29,"SubmissionTest · gửi từ SHORTLISTED không tạo phỏng vấn, chặn gửi trùng và sửa nội dung, công ty xác nhận HIRED, thu hồi rồi phát hành lại và chặn phản hồi cũ."
+T45,Nghiệm thu,MVP,Thu hồi hợp lệ rồi gửi đề nghị mới,Final §91 · REC-118 · Đơn qua OFFER_REVIEW. Phản hồi trên bản bị thu hồi không áp dụng cho bản mới.,Đạt,2026-12-29,"SubmissionTest · gửi từ SHORTLISTED không tạo phỏng vấn, chặn gửi trùng và sửa nội dung, công ty xác nhận HIRED, thu hồi rồi phát hành lại và chặn phản hồi cũ."
+T46,Nghiệm thu,MVP,An rút rồi nộp lại trong cùng kỳ,"Final §91 · REC-122 · Dashboard ghi hai lượt, một người theo cùng tin. Không phục hồi quyền xem bản cũ.",Chưa chạy,,
+T47,Nghiệm thu,MVP,Yêu cầu xóa CV đã nộp,Final §91 · ADM-041 · Tách gỡ thư viện khỏi thu hồi và xóa. Có mã yêu cầu và kết quả cho mỗi nhóm bản sao.,Chưa chạy,,
+T48,Nghiệm thu,MVP,Quản trị tra mã lỗi phân tích CV,Final §91 · ADM-047 · Không xem được nội dung CV gốc qua nhật ký hoặc màn hình tác vụ.,Chưa chạy,,
+T49,Nghiệm thu,MVP,"Một đơn từng qua ba vòng, nay kết thúc","Final §91 · CAN-109 · S05 đếm một lần ở mỗi mốc từng đạt, một trạng thái hiện tại.",Chưa chạy,,
+T50,Nghiệm thu,MVP,An chuyển Java sang AI và chọn mục tiêu,"Final §91 · CAN-110 · Ưu tiên đúng hướng. Không bỏ giới hạn lương, không tự thêm kinh nghiệm.",Đạt,2026-12-29,"JobTest · mục tiêu AI Engineer không kéo Java Developer vào truy vấn, không đổi kinh nghiệm và vẫn chặn lương dưới mức bắt buộc."
+T51,Nghiệm thu,MVP,Java xuất hiện ở dự án và nơi làm,"Final §92 · CAN-111 · Giữ hai chứng cứ và hai nguồn, không suy diễn cấp độ.",Chưa chạy,,
+T52,Nghiệm thu,MVP,Tạm dừng tìm việc,"Final §92 · CAN-112 · Không mở quyền đọc CV, không làm mất đơn, lịch và Offer.",Chưa chạy,,
+T53,Nghiệm thu,MVP,"CV v2 có 2 lượt, v3 có 30 lượt","Final §92 · CAN-113 · Hiện mẫu số, kỳ và loại vị trí. Không kết luận bản tốt nhất.",Chưa chạy,,
+T54,Nghiệm thu,MVP,"Từ chối AI cho Recruiter, vẫn cho cá nhân",Final §92 · CAN-114 · Bên công ty chỉ đọc tệp theo quyền. Không dùng lại phân tích riêng của An.,Đạt,2026-12-29,"MatchTest và jobs.spec.ts · không cấp AI cho công ty vẫn nộp được, không được tạo đối chiếu công ty hay đọc kết quả cá nhân. CV được xem theo quyền của đơn."
+T55,Nghiệm thu,MVP,Hai bản cùng tin và một tin đăng trùng,"Final §92 · CAN-115 · Đếm một nhu cầu duy nhất. Tách bắt buộc và ưu tiên, hiện quy mô mẫu.",Chưa chạy,,
+T56,Nghiệm thu,MVP,"JD cần Java hoặc Kotlin, Spring Boot và một trong hai DB",Final §92 · REC-133 · Java + Spring Boot + MySQL có bằng chứng sử dụng đáp ứng cấu trúc. Không yêu cầu cả năm.,Đạt,2026-12-29,"MatchTest · Java, Spring Boot và MySQL có bằng chứng sử dụng khớp ba nhóm yêu cầu, mỗi nhóm có đủ một lựa chọn."
+T57,Nghiệm thu,MVP,"Ba kỳ tháng 1–6, 4–12 và 7–12 cùng năm","Final §92 · CAN-116 · Kết quả 12 tháng lịch, không suy diễn 12 tháng toàn thời gian.",Chưa chạy,,
+T58,Nghiệm thu,MVP,Có kỹ năng tự khai và thiếu căn cứ trong CV,"Final §92 · CAN-043 · Giải thích hiện điểm cân nhắc và đúng loại nguồn, không tự thêm trích dẫn.",Chưa chạy,,
+T59,Nghiệm thu,MVP,"Nhập JS, Docker và React",Final §92 · ADM-060 · JS được chuẩn hóa. Không tự đánh dấu Docker Compose hoặc Next.js.,Chưa chạy,,
+T60,Nghiệm thu,MVP,Ẩn một công ty sau khi đã ẩn một tin,Final §92 · CAN-117 · Hoàn tác ẩn công ty vẫn giữ lựa chọn ẩn tin riêng. Bộ lọc cứng không đổi.,Chưa chạy,,
+T61,Nghiệm thu,MVP,"Sau nộp, JD v4 giảm lương. An chưa phản hồi","Final §93 · CAN-118 · Hiện khác biệt, giữ v3. Khi đồng ý v4, lưu sự kiện độc lập và giữ hồ sơ đã nộp.",Đạt,2026-12-29,"jobs.spec.ts giảm trần lương từ 15 xuống 12 triệu, xem hai phiên bản và đồng ý. SubmissionTest xác nhận JD hiệu lực, bản gốc, lịch sử và quyền phân tích riêng."
+T62,Nghiệm thu,MVP,Lý do nội bộ khác lời nhắn ứng viên,Final §93 · REC-134 · Chỉ lời nhắn đã xem trước xuất hiện trên giao diện và email ứng viên.,Chưa chạy,,
+T63,Nghiệm thu,MVP,Không nộp tài liệu đúng hạn,"Final §93 · REC-135 · Yêu cầu thành EXPIRED, không tự loại. Rút đơn chặn mở tệp bổ sung.",Đạt,2026-12-29,"DocumentExpiry trong SubmissionTest chuyển EXPIRED, giữ APPLIED. jobs.spec.ts mở DOCX trước khi rút và kiểm tra lại 404 sau khi rút."
+T64,Nghiệm thu,MVP,Lỗi ghi lượt mới khi thay CV,"Final §93 · CAN-120 · Giao dịch hoàn tác. Đơn cũ, quyền đọc và lịch sử còn nguyên, không gửi báo rút.",Đạt,2026-12-29,"SubmissionTest ép lỗi INSERT application_snapshots trong lúc thay CV. Đơn cũ APPLIED, rev, quyền, lịch sử và số sự kiện còn nguyên."
+T65,Nghiệm thu,MVP,Tác vụ nhắc đơn bị chậm chạy lại,"Final §93 · REC-136 · Đúng người chờ, không nhân đôi, không tự REJECTED.",Chưa chạy,,
+T66,Nghiệm thu,MVP,Form phỏng vấn có ghi chú cá nhân,Final §93 · REC-137 · Chỉ công bố phản hồi đã chọn. Không xếp hạng ứng viên bằng AI.,Đạt,2026-12-29,SubmissionTest · tách phản hồi công khai khỏi ghi chú và nhận xét tiêu chí. Không gọi AI đánh giá ứng viên.
+T67,Nghiệm thu,MVP,Từ chối một yêu cầu đổi giờ,Final §93 · REC-138 · Không chuyển DECLINED cho cả buổi. Chỉ dùng lại giờ cũ sau xác nhận của cả hai.,Đạt,2026-12-29,SubmissionTest · từ chối đổi giờ tạm ngừng nhắc đến khi cả hai bên xác nhận lại.
+T68,Nghiệm thu,MVP,Ứng viên rút ở OFFER_REVIEW rồi nộp lại,"Final §93 · CAN-121 · Chỉ tạo đơn khác nếu tin mở, quyền hợp lệ, không có Offer mới và lượt cũ đã rút.",Đạt,2026-12-29,"SubmissionTest · rút ở OFFER_REVIEW và tạo đơn mới đúng điều kiện, giữ đơn cũ."
+T69,Nghiệm thu,MVP,Hai bên xác nhận hủy sau nhận lời,"Final §93 · REC-139 · Kết thúc CANCELLED_AFTER_ACCEPTANCE, Offer vẫn ACCEPTED. Không cộng HIRED, không nộp lại.",Đạt,2026-12-29,"SubmissionTest và jobs.spec.ts · xác nhận hủy, giữ Offer ACCEPTED. Sau 72 giờ Worker chạy lại chỉ tạo một vụ việc, chỉ Admin có quyền được kết luận, không tự tuyển."
+T70,Nghiệm thu,MVP,Truy cập lại sau từng loại kết thúc,"Final §93 · REC-140 · Không mở tệp, tài liệu bổ sung, ghi chú hay nguồn AI. Chỉ hiện mốc tối thiểu.",Đạt,2026-12-29,"SubmissionTest · chặn nộp lại sau từ chối, đã tuyển hoặc từ chối Offer. Thử lại quyền xem CV, chi tiết, tài liệu, ghi chú và cấp quyền AI sau năm loại kết thúc."
+T71,Nghiệm thu,MVP,Người phụ trách bị khóa. Người tiếp nhận từng ứng tuyển,"Final §94 · ADM-061 · Dừng nhận mới, bảo toàn lịch sử, không cho tự xử lý đơn của mình.",Đạt,2026-12-28,"CompanyTest dùng bảng applications thật. Sau khóa tài khoản, người đã từng nộp cùng công ty không được tiếp quản. Không phục hồi phân công cũ khi mở khóa."
+T72,Nghiệm thu,MVP,Tin remote yêu cầu có mặt hằng tuần trong khi ứng viên chọn không đến văn phòng,"Final §94 · REC-141 · Không đưa vào nhóm đạt điều kiện bắt buộc, giải thích điểm xung đột.",Đạt,2026-12-29,JobTest · loại tin remote yêu cầu WEEKLY khi hồ sơ bắt buộc không đến văn phòng. ResultInfo giải thích xung đột theo noOffice.
+T73,Nghiệm thu,MVP,"Cần 15 triệu gross/tháng. Thử trần 25 triệu, 100.000/giờ và 30 triệu/dự án",Final §94 · REC-142 · Trần thiếu sàn nên chưa rõ. Hai tin sau khác chu kỳ. Không tự quy đổi hoặc cộng thưởng.,Đạt,2026-12-28,"JobTest · lọc 15 triệu gross/tháng. Trần 25 triệu chỉ hiện khi bật chưa rõ. Loại 100.000/giờ, 30 triệu/dự án và trần 12 triệu."
+T74,Nghiệm thu,MVP,"Đình chỉ tin đã đóng, đồng thời công ty cũng bị khóa",Final §94 · ADM-062 · Chặn xử lý cũ. Gỡ một lớp không vượt lớp còn lại. Tin vẫn đóng.,Đạt,2026-12-28,"SubmissionTest · khóa công ty và tin đã đóng, mở lại công ty không vượt lớp khóa tin. Gỡ cả hai khôi phục đọc đơn còn quyền, tin vẫn đóng."
+T75,Nghiệm thu,GĐ 2,GĐ 2 • Chọn hai tin khác đơn vị lương,"Final §94 · CAN-123 · So sánh từng cột, hiện thiếu dữ liệu. Chặn chọn tin thứ năm.",Chưa chạy,,
+T76,Nghiệm thu,GĐ 3,GĐ 3 • Hai kỹ năng cùng nằm trên một JD,"Final §94 · CAN-124 · Tỷ lệ có thể cộng trên 100%. Ghi nguồn, kỳ, cỡ mẫu và nhãn giả lập.",Chưa chạy,,
+T77,Nghiệm thu,MVP,"Thu hồi quyền AI giữa lúc chạy, rồi cấp lại","Final §94 · CAN-114 · Tác vụ cũ bị bỏ. Cache, link nguồn và kết quả cũ không tự hiện lại. Đơn còn hiệu lực.",Đạt,2026-12-29,"MatchTest · trả kết quả muộn sau khi rút hoặc thu và cấp lại quyền. Không lưu đoạn, tác vụ cũ 404, chỉ lần cấp mới được sử dụng. jobs.spec.ts kiểm tra 404 trên dịch vụ thật."
+T78,Nghiệm thu,MVP,JD đổi vị trí từ Backend sang bán hàng,Final §94 · REC-143 · Phải tạo tin mới. Không chuyển ứng viên cũ sang tin đó.,Đạt,2026-12-29,SubmissionTest đổi vị trí Backend sang Sales bị trigger từ chối. Không chuyển đơn sang vị trí khác.
+T79,Nghiệm thu,MVP,Lịch cũ đã qua khi đề nghị đổi giờ bị từ chối,"Final §94 · CAN-085 · Không khôi phục giờ đã qua, không tự đánh dấu vắng. Yêu cầu hẹn mới.",Đạt,2026-12-29,"SubmissionTest · từ chối muộn hoặc Worker xử lý khi hai giờ đều qua. Đóng lịch, không ghi vắng, không khôi phục nhắc, trở về SHORTLISTED."
+T80,Nghiệm thu,MVP,Offer hết hạn khi đình chỉ,"Final §94 · ADM-062 · Ghi hết hạn, chuyển chờ xử lý, không tự gia hạn lúc mở lại. Giữ quyền rút hợp lệ.",Đạt,2026-12-29,"SubmissionTest · phản hồi quá hạn trả 409 và ghi EXPIRED, Worker vẫn xử lý khi đình chỉ, gỡ đình chỉ không gia hạn, giữ quyền rút."
+KT01,Kiểm tra thiết kế,System 01a,An chỉ cấp quyền đọc CV rồi chọn phân tích một tin.,§20 · KT01 • P38 · Xin CV_JD_MATCHING. Từ chối thì không có tác vụ. Đồng ý riêng không bật gợi ý.,Chưa chạy,,
+KT02,Kiểm tra thiết kế,System 01a,Tạm dừng worker sau khi gửi yêu cầu. Thu quyền rồi cấp lại trước lúc trả kết quả.,"§20 · KT02 • T77 · Bỏ kết quả cũ, không phát đoạn nguồn. Lượt mới có phiên bản quyền khác.",Chưa chạy,,
+KT03,Kiểm tra thiết kế,System 01a,"Nộp v3, chấp nhận v4, công bố v5.","§20 · KT03 • T61 · Biên nhận v3, phân tích mới và chuẩn bị lịch v4, trang công khai v5.",Chưa chạy,,
+KT04,Kiểm tra thiết kế,System 01a,"Hai thẻ cùng xác nhận, một thẻ gửi phản hồi v4 đã cũ.","§20 · KT04 • P45 · Chặn phản hồi lỗi thời, không lùi bản áp dụng. Gửi lại cùng khóa không thêm sự kiện.",Chưa chạy,,
+KT05,Kiểm tra thiết kế,System 01a,"Lời mời chưa nhận, đến đúng giờ khi worker chưa chạy.","§20 · KT05 • P51 · Từ chối xác nhận muộn. EXPIRED đúng một lần, không ghi NO_SHOW.",Đạt,2026-12-29,"SubmissionTest · máy chủ chặn xác nhận muộn trước Worker. Hai lần xử lý chỉ ghi một InterviewExpired, không ghi vắng."
+KT06,Kiểm tra thiết kế,System 01a,"Đề nghị đổi giờ bị bỏ quên, cả hai giờ đã qua.","§20 · KT06 • T79 · Không khôi phục lịch, không nhắc giờ cũ. Khôi phục bước đúng vòng nếu đơn còn mở.",Đạt,2026-12-29,"SubmissionTest · từ chối muộn hoặc Worker xử lý khi hai giờ đều qua. Đóng lịch, không ghi vắng, không khôi phục nhắc, trở về SHORTLISTED."
+KT07,Kiểm tra thiết kế,System 01a,Yêu cầu hủy và xác nhận HIRED cùng lúc.,§20 · KT07 • P53 · Chỉ lệnh hợp lệ ghi trước thắng. Không có đơn vừa HIRED vừa có yêu cầu hủy đang mở.,Đạt,2026-12-29,SubmissionTest · hai luồng cùng nhận lời và thu hồi hoặc yêu cầu hủy và xác nhận tuyển. Một lệnh thắng. Không tồn tại HIRED với yêu cầu hủy đang mở.
+KT08,Kiểm tra thiết kế,System 01a,Quá 72 giờ chưa trả lời rồi Admin ghi kết quả sau xác minh.,"§20 · KT08 • T69 · Một vụ việc. Không tự tuyển. Nếu hủy, giữ Offer ACCEPTED, chỉ tiêu không tăng.",Đạt,2026-12-29,"SubmissionTest và jobs.spec.ts · xác nhận hủy, giữ Offer ACCEPTED. Sau 72 giờ Worker chạy lại chỉ tạo một vụ việc, chỉ Admin có quyền được kết luận, không tự tuyển."
+KT09,Kiểm tra thiết kế,System 01a,"Lan rời công ty ACTIVE, người thay thế có đơn xung đột.","§20 · KT09 • T71 · Dừng nhận đơn, quyền cũ mất ngay. Không để người mới tự xử lý hồ sơ của họ.",Chưa chạy,,
+KT10,Kiểm tra thiết kế,System 01a,Bàn giao xong khi tin còn bị khóa và Offer quá hạn.,"§20 · KT10 • T74, T80 · Vẫn chặn truy cập. Offer hết hiệu lực. Mở lại không tự kéo dài hạn.",Chưa chạy,,

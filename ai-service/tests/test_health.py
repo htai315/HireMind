@@ -11,5 +11,7 @@ def test_internal_health():
     assert client.get("/api/v1/health").status_code == 404
 
 
-def test_no_inference_before_model_configuration():
-    assert set(app.openapi()["paths"]) == {"/internal/health"}
+def test_only_internal_operations():
+    assert set(app.openapi()["paths"]) == {
+        "/internal/health", "/internal/resumes/parse", "/internal/embeddings", "/internal/rerank",
+    }

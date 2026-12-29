@@ -1,0 +1,194 @@
+:root {
+  font-family: "Manrope Variable", sans-serif;
+  font-size: 14px;
+  background: #f2f5fb;
+  color: #152341;
+  --primary: #194bca;
+  --soft: #ebf1ff;
+  --muted: #52637e;
+  --line: #dce4f1;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, h4, p, ol { margin: 0 }
+button, select, textarea { font: inherit; color: inherit }
+button, select, .inline, h2, h3, a, .badge, .details span, .context {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+button, select {
+  cursor: pointer;
+  font-weight: 750;
+  background: white;
+  border: 1px solid #cbd7ea;
+  padding: 10px 16px;
+  border-radius: 10px;
+  justify-content: center;
+  color: var(--primary);
+}
+button:hover:enabled, select:hover { background: var(--soft); border-color: #9cb9f7 }
+button:disabled { cursor: default; opacity: .42 }
+:focus-visible { outline: 3px solid #128b94; outline-offset: 2px }
+button.primary { color: white; background: var(--primary); border-color: var(--primary) }
+button.primary:hover:enabled { background: #123aa4 }
+svg { flex: none; width: 17px; height: 17px; stroke-width: 2 }
+h1 { font-size: clamp(23px, 2vw, 29px); font-weight: 820; letter-spacing: -.04em; line-height: 1.28 }
+h2 { font-size: 17px; letter-spacing: -.03em }
+h2 svg { width: 21px; height: 21px; color: var(--primary) }
+h3 { font-size: 15px }
+p { line-height: 1.65; color: var(--muted) }
+a { text-decoration: none; color: inherit; font-weight: 750; gap: 4px }
+a:hover { color: var(--primary) }
+.inline { flex-wrap: wrap }
+.between { justify-content: space-between }
+.bare { border-color: transparent; background: none; padding: 7px; font-size: 13px }
+.container { width: min(1152px, 92%); margin-inline: auto }
+header { background: white; border-bottom: 1px solid var(--line) }
+.topbar { display: flex; align-items: center; justify-content: space-between; min-height: 74px; gap: 12px }
+.brand { color: #152c59; font-size: 21px; letter-spacing: -.05em; gap: 9px; font-weight: 850 }
+nav { display: flex; padding: 4px; background: #f0f4f9; border-radius: 12px }
+nav button { background: none; border: none; font-size: 13px; padding: 8px 17px; color: var(--muted); border-radius: 8px }
+nav button[aria-pressed=true] { background: white; box-shadow: 0 1px 5px #102a5b20; color: var(--primary) }
+.utilities button { color: var(--muted) }
+.switch { width: 26px; border-radius: 10px; padding: 3px; background: #8593ae }
+.switch::before { content: ''; display: block; background: white; width: 10px; height: 10px; border-radius: 50% }
+[aria-pressed=true] .switch { background: #087e74 }
+[aria-pressed=true] .switch::before { margin-left: auto }
+.context { margin: 24px 0 16px; gap: 14px; color: var(--muted); font-size: 13px; font-weight: 650 }
+.context b { font-size: 11px; letter-spacing: .075em; border-right: 1px solid #c4cfe4; padding-right: 14px; color: var(--primary) }
+.card { background: white; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 3px 9px #20386f05 }
+.hero { padding: 25px 28px; display: flex; align-items: center; gap: 23px }
+.logo {
+  width: 76px;
+  aspect-ratio: 1;
+  border-radius: 20px;
+  background: linear-gradient(145deg,#09285d 20%,#215ad2);
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 45px;
+  font-weight: 850;
+  position: relative;
+  flex: none;
+}
+.logo::after { position: absolute; content: ''; background: #64e9da; width: 26%; height: 9%; transform: skew(-27deg); top: 58%; left: 48% }
+.company { font-weight: 750; gap: 5px }
+.company svg { color: white; fill: var(--primary); width: 19px; height: 19px }
+.company span { color: var(--muted); font-size: 12px; margin-left: 8px }
+.summary h1 { margin: 4px 0 9px }
+.details { font-size: 13px; color: var(--muted); gap: 6px 18px; font-weight: 600 }
+.details span { gap: 6px }
+.controls { margin-left: auto; justify-content: flex-end }
+.toolbar { margin-block: 17px 12px; font-weight: 750 }
+.columns { display: grid; gap: 20px; grid-template-columns: 1.04fr 1fr; align-items: start }
+.columns > * { min-width: 0 }
+.panel-heading { display: flex; justify-content: space-between; align-items: center; padding: 14px 22px; min-height: 65px; border-bottom: 1px solid var(--line) }
+.badge, .hint { font-size: 12px; font-weight: 700; color: var(--muted) }
+.badge { background: #f0f4fa; padding: 5px 11px; border-radius: 8px }
+.criteria { padding: 12px 14px 0; display: grid; gap: 3px }
+.criteria button {
+  width: 100%; text-align: left; justify-content: start; border-color: transparent; color: #203250;
+  display: grid; grid-template-columns: auto 1fr auto auto; padding: 10px; gap: 12px;
+}
+.code { width: 30px; height: 30px; font-size: 12px; flex: none; color: #4b5e7c; background: #eff3fa; border-radius: 8px; display: grid; place-items: center; font-weight: 800 }
+.criteria button > svg { color: #7485a1 }
+.criteria button[aria-pressed=true] { color: var(--primary); border-color: #b0c8ff; background: #eef4ff }
+.criteria [aria-pressed=true] .code { background: var(--primary); color: white }
+.hint.ok { color: #087262 }
+.hint.warn { color: #96570b }
+.callout { background: #f4f7fd; margin: 14px 21px 21px; border-radius: 12px; padding: 15px 18px; font-size: 13px }
+.callout h3 { color: #244a9d; margin-bottom: 5px; font-size: 14px }
+.callout small { display: block; margin-top: 6px }
+select { padding: 7px 9px; font-size: 13px; color: #253656; border-radius: 8px }
+.viewer { background: #f4f6fa; padding: 0 24px 24px; border-radius: 0 0 18px 18px }
+.tools { display: flex; align-items: center; min-height: 54px; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 650; color: var(--muted) }
+.pages { gap: 10px }
+.pages button { padding: 5px; border-radius: 7px; color: #384d6d }
+.paper { margin-inline: auto; background: white; min-height: 363px; box-shadow: 0 2px 8px #15234114; padding: 26px 32px; border-top: 5px solid #1c4094 }
+.letterhead { display: flex; gap: 14px; align-items: center; padding-bottom: 17px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px }
+.portrait { display: grid; place-items: center; border-radius: 50%; width: 49px; height: 49px; font-weight: 850; font-size: 18px; color: #1746a3; background: #e3edff }
+.letterhead h3 { font-size: 21px; color: #112a5a; letter-spacing: -.04em }
+.section { margin-top: 17px }
+.section h4 { font-size: 12px; text-transform: uppercase; color: #1e4b9b; letter-spacing: .065em; margin-bottom: 4px }
+.section p { font-size: 13px; color: #304059; font-weight: 500 }
+mark { border-radius: 3px; background: #c3f6e6; padding: 2px; color: #095449; box-decoration-break: clone }
+footer { padding: 22px 0 30px; font-size: 12px; color: var(--muted) }
+dialog { padding: 25px; border: none; border-radius: 17px; width: min(440px,92vw); color: inherit }
+dialog::backdrop { background: #0b214572; backdrop-filter: blur(3px) }
+dialog p, .padded > p { margin-top: 10px }
+dialog .inline { justify-content: flex-end; margin-top: 20px }
+dialog .callout { margin-inline: 0 }
+.check { margin: 14px 20px 22px; font-size: 13px; font-weight: 650; color: var(--muted); display: flex; align-items: start; gap: 9px }
+dialog .check { margin-inline: 0 }
+input { margin: 2px 0; accent-color: var(--primary); width: 16px; height: 16px; flex: none }
+.receipt { margin-top: 12px; font-weight: 650 }
+.padded, .notice { padding: 26px }
+main > * + .padded, main > h1 + .columns { margin-top: 18px }
+.flow > * + * { margin-top: 16px }
+.flow label, textarea { display: block }
+textarea { width: 100%; min-height: 100px; border-radius: 8px; border: 1px solid var(--line); padding: 10px; resize: vertical; margin-top: 6px }
+ol { list-style: none; display: flex; gap: 8px 14px; flex-wrap: wrap; color: #087262; font-size: 13px; font-weight: 650; padding: 0 }
+li::before { content: '✓ '; font-weight: bold }
+.review { display: flex; align-items: center; gap: 15px; border-block-start: 1px solid var(--line); padding: 16px 0 }
+.review div { flex: 1 }
+.review p { font-size: 13px }
+dialog .review { font-size: 13px; margin-top: 12px; padding-bottom: 0 }
+dialog .review p { margin: 2px 0 0 }
+.notice { padding-block: 76px; text-align: center }
+.notice svg { width: 34px; height: 34px; color: var(--primary) }
+.notice h1 { margin-block: 14px 6px }
+@media (max-width: 1050px) {
+  .container { width: 95% }
+  .logo { width: 60px; font-size: 36px }
+  .hero { padding: 20px; gap: 16px }
+  .criteria button { gap: 7px; font-size: 13px }
+  .criteria { padding-inline: 9px }
+  .columns { gap: 14px }
+  nav button { padding-inline: 11px }
+}
+@media (max-width: 900px) {
+  .topbar { flex-wrap: wrap; padding: 12px 0 }
+  nav { order: 3; width: 100% }
+  nav button { flex: auto; padding-inline: 6px }
+  .hero { flex-wrap: wrap }
+  .controls { width: 100%; justify-content: flex-start; margin: 0 }
+  .columns { grid-template-columns: minmax(0,1fr) }
+  .container { width: min(94%,680px) }
+}
+@media (max-width: 540px) {
+  .context { margin: 17px 0 13px; font-size: 12px }
+  .brand { font-size: 18px; gap: 6px }
+  .brand img { width: 29px; height: 29px }
+  .utilities { gap: 2px }
+  .utilities button { padding-inline: 4px; font-size: 12px; gap: 5px }
+  .hero { display: grid; grid-template-columns: auto 1fr; gap: 10px 14px; padding: 17px }
+  .summary, .summary .inline { display: contents }
+  .summary .company { display: flex; align-self: end; font-size: 13px }
+  .summary h1 { font-size: 20px; align-self: start; margin: -5px 0 0 }
+  .logo { grid-row: span 2; width: 50px; font-size: 29px; border-radius: 13px }
+  .summary .details { display: flex; grid-column: 1/-1; font-size: 12px; gap: 8px }
+  .details span:last-child { display: none }
+  .controls { grid-column: 1/-1; margin-top: 4px }
+  .controls button { flex: auto; padding: 11px 6px; font-size: 13px }
+  .toolbar { font-size: 12px; margin-block: 10px 6px; gap: 2px }
+  .toolbar button { font-size: 12px; padding-inline: 3px }
+  .criteria button { min-height: 48px; padding: 8px 7px; grid-template-columns: auto 1fr auto }
+  .criteria button > svg { display: none }
+  .criteria button .hint { font-size: 11px; max-width: 88px; text-align: right }
+  .callout { margin: 12px; padding: 13px }
+  .panel-heading { padding-inline: 15px; min-height: 57px }
+  h2 { font-size: 15px }
+  .viewer { padding-inline: 14px }
+  .paper, .padded { padding: 18px }
+  .review { flex-wrap: wrap }
+  .review button { width: 100% }
+  .review .hint { max-width: 92px }
+}
+@media (max-width: 360px) {
+  .utilities button { font-size: 11px; padding-inline: 1px }
+  .topbar { gap: 8px }
+  .brand { font-size: 16px }
+  nav button { font-size: 12px }
+  .summary h1 { font-size: 18px }
+  .controls button { font-size: 12px }
+}

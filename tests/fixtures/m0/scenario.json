@@ -1,0 +1,352 @@
+{
+  "id": "hiremind-m0",
+  "version": 1,
+  "synthetic": true,
+  "use": "TEST_ONLY",
+  "clock": "2026-12-28T09:00:00+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "actors": [
+    {
+      "id": "an",
+      "name": "An",
+      "role": "CANDIDATE",
+      "candidate": "C01",
+      "email": "an@example.test"
+    },
+    {
+      "id": "lan",
+      "name": "Lan",
+      "role": "RECRUITER",
+      "company": "A",
+      "email": "lan@a.example.test"
+    },
+    {
+      "id": "minh",
+      "name": "Minh",
+      "role": "ADMIN",
+      "permissions": [
+        "COMPANY_REVIEW",
+        "JOB_REVIEW",
+        "RESTRICT_JOB"
+      ],
+      "email": "minh@example.test"
+    },
+    {
+      "id": "repB",
+      "name": "Công ty B",
+      "role": "RECRUITER",
+      "company": "B",
+      "email": "recruiter@b.example.test"
+    }
+  ],
+  "companies": [
+    {
+      "id": "A",
+      "name": "Công ty A",
+      "owner": "lan",
+      "state": "VERIFIED"
+    },
+    {
+      "id": "B",
+      "name": "Công ty B",
+      "owner": "repB",
+      "state": "VERIFIED"
+    }
+  ],
+  "profile": {
+    "owner": "an",
+    "id": "C01",
+    "city": "Hà Nội",
+    "minimum": 10000000,
+    "basis": "GROSS",
+    "currency": "VND",
+    "unit": "MONTH",
+    "preference": "RAG",
+    "declared": [
+      "Kafka"
+    ],
+    "available": "2027-01-18",
+    "relocation": false,
+    "goal": "Java Backend"
+  },
+  "cvs": [
+    {
+      "document": "CV-017",
+      "version": 2,
+      "owner": "an",
+      "state": "READY",
+      "file": "CV-017-v2.pdf",
+      "sections": [
+        {
+          "id": "cv2-s01",
+          "page": 1,
+          "title": "Mục tiêu",
+          "text": "Xây dựng dịch vụ Java cho các sản phẩm tìm kiếm và quản lý tài liệu."
+        },
+        {
+          "id": "cv2-s02",
+          "page": 1,
+          "title": "Kỹ năng",
+          "text": "Java, SQL, Git, Docker."
+        },
+        {
+          "id": "cv2-s03",
+          "page": 1,
+          "title": "Học vấn",
+          "text": "Kỹ thuật phần mềm · Đồ án tốt nghiệp về tìm kiếm tài liệu."
+        },
+        {
+          "id": "cv2-s04",
+          "page": 2,
+          "title": "SLAS",
+          "text": "Xây dựng dịch vụ tra cứu tài liệu bằng Spring Boot, PostgreSQL và pgvector cho hệ thống RAG."
+        }
+      ],
+      "sha256": "d4ba963effc936090eef92326c38131be42cf0ab7206b530995f0ee4e09eb474"
+    },
+    {
+      "document": "CV-017",
+      "version": 3,
+      "owner": "an",
+      "state": "READY",
+      "file": "CV-017-v3.docx",
+      "sections": [
+        {
+          "id": "cv3-s01",
+          "page": 1,
+          "title": "Mục tiêu",
+          "text": "Phát triển API Java và tự động hóa kiểm thử dịch vụ."
+        },
+        {
+          "id": "cv3-s02",
+          "page": 1,
+          "title": "Kỹ năng",
+          "text": "Java, SQL, Git, Docker."
+        },
+        {
+          "id": "cv3-s03",
+          "page": 2,
+          "title": "SLAS",
+          "text": "Xây dựng API tra cứu tài liệu với Spring Boot và PostgreSQL."
+        },
+        {
+          "id": "cv3-s04",
+          "page": 2,
+          "title": "Môi trường phát triển",
+          "text": "Dùng Docker Compose để khởi động bộ dịch vụ thử nghiệm."
+        }
+      ],
+      "sha256": "89580b8c9ce26cbb851aa862b300d3dfe7ea408c723015dd9a5ca1d82e332f7b"
+    }
+  ],
+  "job": {
+    "id": "JOB-042",
+    "title": "Java Backend Fresher",
+    "owner": "A",
+    "recruiter": "lan",
+    "state": "OPEN",
+    "city": "Hà Nội",
+    "min": 12000000,
+    "max": 16000000,
+    "basis": "GROSS",
+    "unit": "MONTH",
+    "currency": "VND",
+    "level": "Fresher",
+    "currentVersion": 3,
+    "versions": [
+      {
+        "version": 1,
+        "status": "CHANGES_REQUESTED",
+        "summary": "Nhận người mới nhưng yêu cầu ít nhất một năm kinh nghiệm."
+      },
+      {
+        "version": 2,
+        "status": "SUPERSEDED",
+        "summary": "Nhận người mới, không yêu cầu kinh nghiệm. Cần Java, Spring Boot và PostgreSQL."
+      },
+      {
+        "version": 3,
+        "status": "PUBLISHED",
+        "summary": "Giữ điều kiện v2, bổ sung ưu tiên Docker Compose và Kafka."
+      }
+    ],
+    "requirements": [
+      {
+        "id": "J1",
+        "title": "Hà Nội · 12–16 triệu gross",
+        "kind": "Bộ lọc",
+        "result": "Đạt bộ lọc",
+        "explanation": "Khớp Hà Nội. Cận dưới 12 triệu gross/tháng cao hơn mức 10 triệu An đã chọn.",
+        "source": "profile"
+      },
+      {
+        "id": "J2",
+        "title": "Không yêu cầu kinh nghiệm",
+        "kind": "Điều kiện",
+        "result": "Đạt điều kiện",
+        "explanation": "JD ghi rõ nhận người mới, không yêu cầu kinh nghiệm.",
+        "source": "job"
+      },
+      {
+        "id": "J3",
+        "title": "Java",
+        "kind": "Bắt buộc",
+        "result": "Có đề cập",
+        "explanation": "Java xuất hiện trong danh sách kỹ năng. Chưa xác định mức thành thạo.",
+        "source": "cv2-s02"
+      },
+      {
+        "id": "J4",
+        "title": "Spring Boot và PostgreSQL",
+        "kind": "Bắt buộc",
+        "rule": {
+          "op": "ALL_OF",
+          "items": [
+            "Spring Boot",
+            "PostgreSQL"
+          ]
+        },
+        "result": "Có mô tả sử dụng",
+        "explanation": "An mô tả dùng cả hai công nghệ trong dự án SLAS. Chưa xác định số năm kinh nghiệm.",
+        "source": "cv2-s04"
+      },
+      {
+        "id": "J5",
+        "title": "Docker Compose",
+        "kind": "Ưu tiên",
+        "result": "Cần làm rõ",
+        "explanation": "CV có Docker. Chưa đủ căn cứ để xác nhận đã dùng Docker Compose.",
+        "source": "cv2-s02"
+      },
+      {
+        "id": "J6",
+        "title": "Kafka",
+        "kind": "Ưu tiên",
+        "result": "Chưa có bằng chứng",
+        "explanation": "Đã đọc đủ CV v2. Kafka chỉ có trong hồ sơ tự khai của An. Không thể suy ra An không biết Kafka.",
+        "source": null
+      }
+    ]
+  },
+  "searchExamples": [
+    {
+      "company": "A",
+      "title": "Java Backend Fresher",
+      "city": "Hà Nội",
+      "floor": 12000000,
+      "ceiling": 16000000,
+      "status": "OPEN",
+      "basis": "GROSS",
+      "result": "INCLUDE"
+    },
+    {
+      "company": "B",
+      "title": "Java Developer",
+      "city": "Hà Nội",
+      "floor": 8000000,
+      "ceiling": 15000000,
+      "status": "OPEN",
+      "basis": "GROSS",
+      "result": "BELOW_MINIMUM"
+    },
+    {
+      "company": "C",
+      "title": "Backend Developer",
+      "city": "Hà Nội",
+      "floor": null,
+      "ceiling": null,
+      "status": "OPEN",
+      "basis": null,
+      "result": "UNKNOWN"
+    },
+    {
+      "company": "D",
+      "title": "Java Developer",
+      "city": "Hà Nội",
+      "floor": 13000000,
+      "ceiling": 16000000,
+      "status": "PAUSED",
+      "basis": "GROSS",
+      "result": "INACTIVE"
+    }
+  ],
+  "consents": [
+    {
+      "purpose": "CV_PARSING",
+      "owner": "an",
+      "scope": "CV-017/v2",
+      "version": 1,
+      "granted": true
+    },
+    {
+      "purpose": "CV_IMPROVEMENT",
+      "owner": "an",
+      "scope": "CV-017/v2",
+      "version": 0,
+      "granted": false
+    },
+    {
+      "purpose": "JOB_RECOMMENDATION",
+      "owner": "an",
+      "scope": "C01",
+      "version": 0,
+      "granted": false
+    },
+    {
+      "purpose": "CV_JD_MATCHING",
+      "owner": "an",
+      "scope": "CV-017/v2 + JOB-042/v3",
+      "version": 0,
+      "granted": false
+    },
+    {
+      "purpose": "RECRUITER_ANALYSIS",
+      "owner": "an",
+      "scope": "A + HM-017 + CV-017/v2 + JOB-042/v3",
+      "version": 0,
+      "granted": false
+    },
+    {
+      "purpose": "MODEL_EVALUATION",
+      "owner": "an",
+      "scope": "NONE",
+      "version": 0,
+      "granted": false
+    }
+  ],
+  "examples": {
+    "original": {
+      "id": "HM-017",
+      "applicant": "C01",
+      "company": "A",
+      "job": "JOB-042",
+      "cv": 2,
+      "jd": 3,
+      "submittedJobVersion": 3,
+      "effectiveJobVersion": 3,
+      "contact": "an@example.test",
+      "source": "cv2-s04"
+    },
+    "reapply": {
+      "id": "HM-025",
+      "applicant": "C01",
+      "company": "A",
+      "job": "JOB-042",
+      "cv": 3,
+      "jd": 4,
+      "submittedJobVersion": 4,
+      "effectiveJobVersion": 4,
+      "contact": "an+v3@example.test",
+      "source": "cv3-s03"
+    },
+    "optionalRevision": {
+      "version": 4,
+      "status": "PENDING_REVIEW",
+      "summary": "Đề xuất thay đổi yêu cầu, chỉ dùng trong nhánh nộp lại của §29."
+    },
+    "slot": "05/01/2027 · 09:00",
+    "alternative": "06/01/2027 · 14:00",
+    "offer": "14 triệu VND gross/tháng",
+    "note": "Trao đổi thêm về cách thiết kế chỉ mục cho SLAS."
+  }
+}

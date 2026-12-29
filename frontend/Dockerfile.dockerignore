@@ -1,9 +1,10 @@
 **
-!frontend/
 !frontend/src/**
 !frontend/public/**
 !frontend/tests/**
 !frontend/index.html
+!frontend/demo/index.html
+!tests/fixtures/m0/scenario.json
 !frontend/package.json
 !frontend/package-lock.json
 !frontend/tsconfig.json

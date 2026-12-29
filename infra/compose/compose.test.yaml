@@ -3,6 +3,9 @@ services:
   api:
     environment:
       SPRING_PROFILES_ACTIVE: test
+      HM_ORIGIN: http://127.0.0.1:${TEST_WEB_PORT:-18080}
+  mailpit:
+    ports: !override ["127.0.0.1:${TEST_MAILPIT_PORT:-18025}:8025"]
   worker:
     environment:
       SPRING_PROFILES_ACTIVE: test,worker

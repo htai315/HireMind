@@ -1,0 +1,7 @@
+.inbox article { padding-block:16px }
+.inbox article .spread { margin-bottom:4px }
+.inbox article .row { margin-top:12px; justify-content:space-between }
+.inbox article.unread { border-left:4px solid #214fd2 }
+.inbox article.unread b { color:#1844af }
+.inbox .check input { flex:none; margin:0 }
+.inbox .check { margin:8px 0 }

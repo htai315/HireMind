@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiến độ dự án · HireMind</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5fa;color:#162949;font:15px/1.55 system-ui,sans-serif}
+header{background:#142a52;color:white}
+main,nav{width:min(1160px,94%);margin:auto}
+nav,nav a,header strong,.summary,.filters,footer,.line{display:flex;align-items:center;gap:12px}
+nav{min-height:70px;flex-wrap:wrap;padding:12px 0}
+nav strong{margin-right:auto;font-size:21px;letter-spacing:-.7px}
+a{color:inherit;text-decoration:none}
+nav a{font-size:14px;color:#deeafe;padding:6px}
+a:hover{text-decoration:underline}
+h1{font-size:clamp(26px,4vw,36px);letter-spacing:-1px;line-height:1.22;margin:0}
+.line{justify-content:space-between;flex-wrap:wrap;margin:36px 0 20px}
+small,.muted,footer{font-size:13px;color:#516480}
+.summary{gap:0;display:grid;grid-template-columns:repeat(5,1fr);margin-bottom:23px;padding:20px 0}
+.summary,article{border:1px solid #d8e2f0;border-radius:15px;background:white}
+.summary div{padding:0 22px;border-left:1px solid #e3ebf5}
+.summary div:first-child{border:0}
+.summary b{display:block;font-size:24px;color:#1847ae;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.summary small{font-size:14px}
+#focus{padding:13px 18px;background:#e7f0ff;border-radius:14px 14px 0 0;font-weight:600;font-size:14px}
+#focus span{color:#4d6383;margin-right:8px}
+#next{background:none;border:none;padding:3px 0;text-align:left}
+#next:hover{text-decoration:underline}
+.filters{padding:18px;flex-wrap:wrap}
+input,select,button{background:white;color:#1c3553;border:1px solid #bbcde2;border-radius:8px;padding:9px 12px;font:inherit;min-width:0}
+input{flex:1;min-width:min(240px,100%)}
+button,select,summary{cursor:pointer}
+button{color:#1944ac;font-weight:600}
+button:hover{background:#eff4ff}
+:focus-visible{outline:3px solid #4b82ec;outline-offset:2px}
+#hits{margin:0 18px 12px;display:block}
+table{border-spacing:0;width:100%;text-align:left;table-layout:fixed}
+th,td{padding:14px 18px;border-top:1px solid #e1e9f3;vertical-align:top;overflow-wrap:anywhere}
+th{background:#f6f9fd;font-size:13px;color:#41587b}
+th:first-child{width:20%}
+th:nth-child(3){width:18%}
+th:last-child{width:24%}
+td strong{color:#1a45a7;font:600 14px/1.5 Consolas,monospace}
+td small{display:block;margin-top:4px}
+td:last-child{font-size:14px;color:#435674}
+tr:hover{background:#f8fbff}
+summary{font-weight:600}
+details p{margin:7px 0 0;font-size:14px;color:#4c6082}
+.badge{display:inline-block;font-size:13px;font-weight:650;padding:4px 10px;border-radius:7px;color:#475b75;background:#edf2f7}
+.ok{color:#12644e;background:#d8f6ea}
+.doing{color:#1744b7;background:#e6eeff}
+.check{color:#81520a;background:#fff0cb}
+.block{color:#a33132;background:#ffe5e6}
+#more{display:block;margin:16px auto}
+#more[hidden]{display:none}
+footer{justify-content:space-between;flex-wrap:wrap;margin:16px 4px 34px}
+footer a{font-weight:650;color:#1744b7}
+@media(max-width:900px){
+ .summary div{padding:0 12px}
+ .filters input{flex-basis:100%}
+ select{flex:auto}
+ th,td{padding:12px}
+}
+@media(max-width:680px){
+ nav{gap:8px}nav a{padding:3px;font-size:13px}
+ nav strong{font-size:18px;gap:6px}
+ .line{margin-top:22px;gap:4px}
+ .summary{grid-template-columns:1fr 1fr;padding:8px 0;row-gap:12px}
+ .summary div{border:none}.summary div:last-child{grid-column:span 2}
+ .summary b{font-size:21px}
+ .filters{padding:12px;gap:8px}
+ .filters select{max-width:100%}
+ body{font-size:14px}
+ table,tbody,td{display:block}
+ thead{display:none}
+ tr{display:grid;grid-template-columns:1fr auto;gap:8px;padding:14px;border-top:1px solid #dde5ef}
+ td{padding:0;border:none}
+ td:nth-child(2),td:last-child{grid-column:1/-1}
+ td:nth-child(3){grid-area:1/2;text-align:right}
+ td:last-child:empty{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Tài liệu">
+<strong><img src="../../frontend/public/mark.svg" width="32" height="32" alt="">HireMind</strong>
+<a href="../../PROGRESS.md">Bàn giao</a>
+<a href="LOG.md">Nhật ký</a>
+<a href="tasks.csv" download>Tải CSV</a>
+</nav>
+</header>
+<main>
+<div class="line"><h1>Tiến độ dự án</h1><span class="muted" id="date"></span></div>
+<section class="summary" aria-label="Tổng quan" id="totals"></section>
+<article>
+<div id="focus" hidden><span>Tiếp tục lộ trình</span> <button id="next"></button></div>
+<div class="filters" role="search">
+<input type="search" id="query" aria-label="Tìm công việc" placeholder="Tìm mã, chức năng, bằng chứng…">
+<select id="kind" aria-label="Nhóm"><option value="">Tất cả nhóm</option></select>
+<select id="phase" aria-label="Phạm vi"><option value="">Mọi phạm vi</option></select>
+<select id="state" aria-label="Trạng thái"><option value="">Mọi trạng thái</option></select>
+<button id="clear">Xóa lọc</button>
+</div>
+<span id="hits" class="muted" role="status"></span>
+<table aria-label="Danh sách công việc">
+<thead><tr><th>Mã và phạm vi</th><th>Công việc và điều kiện</th><th>Trạng thái</th><th>Ghi chú và bằng chứng</th></tr></thead>
+<tbody id="body"></tbody>
+</table>
+<button id="more" hidden>Hiện thêm</button>
+</article>
+<footer><span>Chọn tên việc để xem căn cứ. Số liệu tổng quan tính theo từng nhóm riêng.</span><a href="README.md">Cách cập nhật tiến độ</a></footer>
+</main>
+<script>
+const rows = /*TASK_DATA*/;
+const byId = id => document.getElementById(id);
+const [query,kind,phase,state] = ['query','kind','phase','state'].map(byId);
+const normalized = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const queue = rows.filter(r=>r[1]==='Lộ trình');
+const next = queue.find(r=>r[5]==='Đang làm') || queue.find(r=>r[5]==='Chưa làm');
+if (next) {
+  byId('focus').hidden=false;
+  byId('next').textContent=next[0]+' · '+next[3]+' →';
+  byId('next').onclick=()=>{
+    kind.value=phase.value=state.value='';
+    query.value=next[0];
+    refresh();
+    const first=byId('body').querySelector('details');
+    if(first) first.open=true;
+  };
+}
+const searchable = rows.map(r => normalized(r.join(' ')));
+function add(parent, tag, text='') {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  parent.append(node);
+  return node;
+}
+for (const [select,column] of [[kind,1],[phase,2],[state,5]]) {
+  const values=column===5 ? ['Chưa làm','Đang làm','Chờ kiểm tra','Bị chặn','Đã xong','Chưa chạy','Đang chạy','Không đạt','Đạt'] : new Set(rows.map(r=>r[column]));
+  for (const value of values) select.add(new Option(value,value));
+}
+byId('date').textContent = 'Cập nhật gần nhất ' + rows.map(r=>r[6]).sort().at(-1).split('-').reverse().join('/');
+for (const [title,filter] of [
+  ['Nền tảng', r=>r[1]==='Nền tảng'],
+  ['Việc theo lộ trình',r=>r[1]==='Lộ trình'],
+  ['Thao tác MVP',r=>r[1]==='Thao tác' && r[2]==='MVP'],
+  ['API đề xuất',r=>r[1]==='API đề xuất'],
+  ['Ca thử đã đạt',r=>['Nghiệm thu','Kiểm tra thiết kế'].includes(r[1])],
+]) {
+  const group=rows.filter(filter);
+  const box=add(byId('totals'),'div');
+  add(box,'small',title);
+  add(box,'b',group.filter(r=>['Đã xong','Đạt'].includes(r[5])).length+' / '+group.length);
+}
+const colors = {'Đã xong':'ok','Đạt':'ok','Đang làm':'doing','Đang chạy':'doing','Chờ kiểm tra':'check','Bị chặn':'block','Không đạt':'block'};
+let limit=30;
+function show() {
+  const terms=normalized(query.value.trim()).split(/\s+/);
+  const matches=rows.filter((r,i)=> (!kind.value || kind.value===r[1]) && (!phase.value || phase.value===r[2])
+    && (!state.value || state.value===r[5]) && terms.every(term=>searchable[i].includes(term)));
+  byId('hits').textContent = matches.length ? 'Hiển thị '+Math.min(matches.length,limit)+' trên '+matches.length+' mục phù hợp' : 'Không có kết quả. Thử thay đổi bộ lọc.';
+  const body=byId('body');
+  body.replaceChildren();
+  for (const [id,category,scope,title,info,status,date,note] of matches.slice(0,limit)) {
+    const tr=add(body,'tr');
+    const key=add(tr,'td');
+    add(key,'strong',id);
+    add(key,'small',category+' · '+scope);
+    const details=add(add(tr,'td'),'details');
+    add(details,'summary',title);
+    add(details,'p',info);
+    const progress=add(tr,'td');
+    add(progress,'span',status).className='badge '+(colors[status]||'');
+    if (date) add(progress,'small',date.split('-').reverse().join('/'));
+    add(tr,'td',note);
+  }
+  byId('more').hidden=limit>=matches.length;
+}
+function refresh(){limit=30;show()}
+for(const el of [query,kind,phase,state]) el.addEventListener('input',refresh);
+byId('clear').onclick=()=>{for(const el of [query,kind,phase,state]) el.value='';refresh();query.focus()};
+byId('more').onclick=()=>{limit+=50;show()};
+show();
+</script>
+</body>
+</html>
